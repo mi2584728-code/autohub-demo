@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>الصيانة · لوحة الموظفين · أوتو هب</title>
+<meta name="description" content="أعمال الورشة وسجل الصيانة">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أوتو هب">
+<meta property="og:title" content="الصيانة · أوتو هب">
+<meta property="og:description" content="أعمال الورشة وسجل الصيانة">
+<meta property="og:url" content="http://127.0.0.1:3311/staff/maintenance">
+<meta property="og:image" content="http://127.0.0.1:3311/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="١٢٠٠">
+<meta property="og:image:height" content="٦٣٠">
+<meta property="og:image:alt" content="أوتو هب - معرض سيارات">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الصيانة · أوتو هب">
+<meta name="twitter:description" content="أعمال الورشة وسجل الصيانة">
+<meta name="twitter:image" content="http://127.0.0.1:3311/og-image.png">
+<link rel="canonical" href="./index.html">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="apple-touch-icon" href="../../icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أوتو هب">
+</head>
+<body class="app">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<div class="cold-start" role="status"><span>السيرفر كان لسه صاحي، فالصفحة دي يمكن خدت لحظة. اللي بعدها سريع على طول.</span></div>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo logo-light" href="../../index.html">
+      <span class="logo-mark">AH</span>
+      <span class="logo-text"><span class="logo-name">أوتو<span>هب</span></span><small>لوحة الموظفين</small></span>
+    </a>
+    <form class="side-search" method="get" action="../../index.html" role="search">
+      <input class="input input-sm" type="search" name="q" value="" placeholder="لوحة أو موديل أو تليفون" aria-label="ابحث في السيارات والعملاء والقطع">
+      <button class="btn btn-sm" type="submit">بحث</button>
+    </form>
+    <button class="side-toggle" type="button" data-side-toggle aria-expanded="false" aria-controls="side-nav">القائمة</button>
+    <div class="side-nav" id="side-nav">
+      <p class="side-title">مساحة العمل</p>
+      <a class="side-link" href="../index.html">
+      <span class="side-dot"></span>لوحة التحكم</a><a class="side-link" href="../activity/index.html">
+      <span class="side-dot"></span>النشاط</a><a class="side-link" href="../stock-ageing/index.html">
+      <span class="side-dot"></span>أعمار المخزون</a><a class="side-link" href="../data-health/index.html">
+      <span class="side-dot"></span>صحة البيانات</a><a class="side-link" href="../roles/index.html">
+      <span class="side-dot"></span>الأدوار</a><a class="side-link" href="../guide/index.html">
+      <span class="side-dot"></span>دلائل الاستخدام</a><a class="side-link" href="../../password/index.html">
+      <span class="side-dot"></span>كلمة السر</a><a class="side-link" href="../cars/index.html">
+      <span class="side-dot"></span>السيارات</a><a class="side-link" href="../cars/deleted/index.html">
+      <span class="side-dot"></span>السيارات المحذوفة</a><a class="side-link" href="../test-drives/index.html">
+      <span class="side-dot"></span>تجارب القيادة</a><a class="side-link" href="../sales/index.html">
+      <span class="side-dot"></span>المبيعات</a><a class="side-link active" href="./index.html">
+      <span class="side-dot"></span>الصيانة</a><a class="side-link" href="../reminders/index.html">
+      <span class="side-dot"></span>تذكيرات الصيانة</a><a class="side-link" href="../inventory/index.html">
+      <span class="side-dot"></span>المخزون</a><a class="side-link" href="../suppliers/index.html">
+      <span class="side-dot"></span>الموردون</a><a class="side-link" href="../purchase-orders/index.html">
+      <span class="side-dot"></span>أوامر الشراء</a><a class="side-link" href="../compliance/index.html">
+      <span class="side-dot"></span>التأمين</a><a class="side-link" href="../cancellations/index.html">
+      <span class="side-dot"></span>الإلغاءات</a><a class="side-link" href="../customers/index.html">
+      <span class="side-dot"></span>العملاء</a><a class="side-link" href="../calendar/index.html">
+      <span class="side-dot"></span>المواعيد</a><a class="side-link" href="../wall/index.html">
+      <span class="side-dot"></span>شاشة العرض</a><a class="side-link" href="../templates/index.html">
+      <span class="side-dot"></span>قوالب الرسائل</a><a class="side-link" href="../reports/index.html">
+      <span class="side-dot"></span>التقارير</a><a class="side-link" href="../analytics/index.html">
+      <span class="side-dot"></span>التحليلات</a><a class="side-link" href="../requests/index.html">
+      <span class="side-dot"></span>طلبات العملاء</a><a class="side-link" href="../chat/index.html">
+      <span class="side-dot"></span>صندوق المحادثات</a><a class="side-link" href="../payments/index.html">
+      <span class="side-dot"></span>تحويلات العربون</a><a class="side-link" href="../messages/index.html">
+      <span class="side-dot"></span>صندوق الرسائل</a><a class="side-link" href="../owner/index.html">
+      <span class="side-dot"></span>لوحة المالك</a><a class="side-link" href="../integrations/index.html">
+      <span class="side-dot"></span>الربط بالخدمات</a><a class="side-link" href="../../sessions/index.html">
+      <span class="side-dot"></span>الأجهزة المسجلة</a>
+      <p class="side-title">الإدارة</p><a class="side-link" href="../../admin/users/index.html">
+      <span class="side-dot"></span>المستخدمون</a><a class="side-link" href="../../admin/branches/index.html">
+      <span class="side-dot"></span>الفروع</a><a class="side-link" href="../../admin/activity/index.html">
+      <span class="side-dot"></span>سجل النشاط</a><a class="side-link" href="../../admin/exports/index.html">
+      <span class="side-dot"></span>التصدير</a><a class="side-link" href="../../admin/backups/index.html">
+      <span class="side-dot"></span>النسخ الاحتياطية</a><a class="side-link" href="../../admin/demo/index.html">
+      <span class="side-dot"></span>بيانات العرض</a><a class="side-link" href="../../admin/settings/index.html">
+      <span class="side-dot"></span>الإعدادات</a><a class="side-link" href="../../admin/security/index.html">
+      <span class="side-dot"></span>الأمان</a><a class="side-link" href="../../admin/status/index.html">
+      <span class="side-dot"></span>الحالة</a>
+      <p class="side-title">لتقرير الواجب</p><a class="side-link" href="../schema/index.html">
+      <span class="side-dot"></span>تصميم قاعدة البيانات</a><a class="side-link" href="../api/index.html">
+      <span class="side-dot"></span>واجهة للمبرمجين</a><a class="side-link" href="../changelog/index.html">
+      <span class="side-dot"></span>سجل التغييرات</a><a class="side-link" href="../handover/index.html">
+      <span class="side-dot"></span>ملف التسليم</a>
+    </div>
+    <a class="side-user" href="../profile/index.html" title="ملفي">
+      <span class="avatar avatar-dark">م.إ</span>
+      <div>
+        <p class="side-user-name">Mohamed Ibrahem</p>
+        <p class="side-user-role">مدير النظام</p>
+      </div>
+    </a>
+    <form method="post" action="../../index.html" class="side-logout"><input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa"><button class="btn btn-link btn-link-light" type="submit">تسجيل الخروج</button></form>
+    <div class="prefs">
+    <a class="pref-btn" href="../../index.html" title="تغيير اللغة">إنجليزي</a>
+    <a class="pref-btn" href="../../index.html" title="تغيير الوضع">ليلي</a>
+  </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <header class="main-head">
+      <div>
+        <h1>الصيانة</h1>
+        <p class="muted">أعمال الورشة وسجل الصيانة</p>
+      </div>
+      <div class="main-actions"><form class="branch-pick staff-branch-pick" method="get" action="../../index.html">
+      <input type="hidden" name="next" value="/staff/maintenance">
+      <select name="branch" aria-label="الفرع اللي هتشتغل فيه" data-branch-pick><option value="" selected>كل الفروع</option><option value="5">أوتو هب ٦ أكتوبر</option><option value="1">أوتو هب الإسكندرية</option><option value="2">أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <noscript><button class="pref-btn" type="submit">اعرض</button></noscript>
+    </form></div>
+    </header>
+    
+    
+    
+  <form class="toolbar" method="get" action="./index.html">
+    <select class="input" name="status" aria-label="الحالة">
+      <option value="">كل الحالات</option>
+      <option value="Scheduled">مجدول</option><option value="In Progress">قيد التنفيذ</option><option value="Completed">مكتمل</option><option value="Cancelled">ملغي</option>
+    </select>
+    <button class="btn btn-ghost" type="submit">فلتر</button>
+    <span class="muted small">١٧ عمل</span>
+  </form>
+  <div class="card">
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الوقت</th><th>السيارة</th><th>عميل</th><th>العمل</th><th>الفرع</th><th>الحالة</th><th class="num">التكلفة</th><th></th></tr></thead>
+        <tbody><tr>
+            <td>الاثنين، ٤ يناير ٢٠٢٧، ١١:٠٠ ص</td>
+            <td><strong>Nissan Sunny</strong><div class="muted small"><bdi class="stock">AH-0007</bdi></div></td>
+            <td>داليا فتحي</td>
+            <td>صيانة التكييف وشحن الفريون</td>
+            <td>أوتو هب الجيزة</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+            <td class="num">ج.م ٢,٤٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="In Progress">
+                <button class="btn btn-ghost btn-sm" type="submit">قيد التنفيذ</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Waiting for parts">
+                <button class="btn btn-ghost btn-sm" type="submit">في انتظار قطع الغيار</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                  <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                  <input type="hidden" name="status" value="Completed">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="cost" value="2400" aria-label="التكلفة الإجمالية (القطع محسوبة)" title="التكلفة الإجمالية (القطع محسوبة)" style="width:110px">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="mileage" value="" placeholder="km" aria-label="العداد" style="width:96px">
+                  <input class="input input-sm" type="text" name="closingNote" maxlength="600" placeholder="اللي اتعمل" aria-label="اللي اتعمل" required style="width:200px">
+                  <button class="btn btn-primary btn-sm" type="submit">إكمال</button>
+                </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Cancelled">
+                <button class="btn btn-danger btn-sm" type="submit">ملغي</button>
+              </form></td>
+          </tr><tr>
+            <td>السبت، ٢ يناير ٢٠٢٧، ٩:٠٠ ص</td>
+            <td><strong>BMW 320i</strong><div class="muted small"><bdi class="stock">AH-0012</bdi></div></td>
+            <td>طارق نبيل</td>
+            <td>صيانة دورية كاملة عند ٤٠,٠٠٠ كم</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+            <td class="num">ج.م ٦,٥٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="In Progress">
+                <button class="btn btn-ghost btn-sm" type="submit">قيد التنفيذ</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Waiting for parts">
+                <button class="btn btn-ghost btn-sm" type="submit">في انتظار قطع الغيار</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                  <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                  <input type="hidden" name="status" value="Completed">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="cost" value="6500" aria-label="التكلفة الإجمالية (القطع محسوبة)" title="التكلفة الإجمالية (القطع محسوبة)" style="width:110px">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="mileage" value="" placeholder="km" aria-label="العداد" style="width:96px">
+                  <input class="input input-sm" type="text" name="closingNote" maxlength="600" placeholder="اللي اتعمل" aria-label="اللي اتعمل" required style="width:200px">
+                  <button class="btn btn-primary btn-sm" type="submit">إكمال</button>
+                </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Cancelled">
+                <button class="btn btn-danger btn-sm" type="submit">ملغي</button>
+              </form></td>
+          </tr><tr>
+            <td>الجمعة، ١ يناير ٢٠٢٧، ١٠:٠٠ ص</td>
+            <td><strong>Toyota Corolla</strong><div class="muted small"><bdi class="stock">AH-0001</bdi></div></td>
+            <td>أحمد سمير</td>
+            <td>فحص صوت الفرامل</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+            <td class="num">ج.م ٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="In Progress">
+                <button class="btn btn-ghost btn-sm" type="submit">قيد التنفيذ</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Waiting for parts">
+                <button class="btn btn-ghost btn-sm" type="submit">في انتظار قطع الغيار</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                  <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                  <input type="hidden" name="status" value="Completed">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="cost" value="0" aria-label="التكلفة الإجمالية (القطع محسوبة)" title="التكلفة الإجمالية (القطع محسوبة)" style="width:110px">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="mileage" value="" placeholder="km" aria-label="العداد" style="width:96px">
+                  <input class="input input-sm" type="text" name="closingNote" maxlength="600" placeholder="اللي اتعمل" aria-label="اللي اتعمل" required style="width:200px">
+                  <button class="btn btn-primary btn-sm" type="submit">إكمال</button>
+                </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Cancelled">
+                <button class="btn btn-danger btn-sm" type="submit">ملغي</button>
+              </form></td>
+          </tr><tr>
+            <td>الجمعة، ١ يناير ٢٠٢٧، ٩:٠٠ ص</td>
+            <td><strong>Hyundai Elantra</strong><div class="muted small"><bdi class="stock">AH-0003</bdi></div></td>
+            <td>منى خالد</td>
+            <td>تغيير زيت الفرامل وفحص كامل</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-waiting-for-parts">في انتظار قطع الغيار</span></td>
+            <td class="num">ج.م ٣,١٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="In Progress">
+                <button class="btn btn-ghost btn-sm" type="submit">قيد التنفيذ</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                  <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                  <input type="hidden" name="status" value="Completed">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="cost" value="3100" aria-label="التكلفة الإجمالية (القطع محسوبة)" title="التكلفة الإجمالية (القطع محسوبة)" style="width:110px">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="mileage" value="" placeholder="km" aria-label="العداد" style="width:96px">
+                  <input class="input input-sm" type="text" name="closingNote" maxlength="600" placeholder="اللي اتعمل" aria-label="اللي اتعمل" required style="width:200px">
+                  <button class="btn btn-primary btn-sm" type="submit">إكمال</button>
+                </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Cancelled">
+                <button class="btn btn-danger btn-sm" type="submit">ملغي</button>
+              </form></td>
+          </tr><tr>
+            <td>الثلاثاء، ٢٩ ديسمبر ٢٠٢٦، ١٠:٠٠ ص</td>
+            <td><strong>Skoda Octavia</strong><div class="muted small"><bdi class="stock">AH-0016</bdi></div></td>
+            <td>نورهان عادل</td>
+            <td>تغيير تيل وأقراص الفرامل</td>
+            <td>أوتو هب الجيزة</td>
+            <td><span class="pill pill-in-progress">قيد التنفيذ</span></td>
+            <td class="num">ج.م ٨,٩٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Waiting for parts">
+                <button class="btn btn-ghost btn-sm" type="submit">في انتظار قطع الغيار</button>
+              </form><form method="post" action="../../index.html" class="inline">
+                  <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                  <input type="hidden" name="status" value="Completed">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="cost" value="8900" aria-label="التكلفة الإجمالية (القطع محسوبة)" title="التكلفة الإجمالية (القطع محسوبة)" style="width:110px">
+                  <input class="input input-sm" type="text" inputmode="numeric" data-number name="mileage" value="" placeholder="km" aria-label="العداد" style="width:96px">
+                  <input class="input input-sm" type="text" name="closingNote" maxlength="600" placeholder="اللي اتعمل" aria-label="اللي اتعمل" required style="width:200px">
+                  <button class="btn btn-primary btn-sm" type="submit">إكمال</button>
+                </form><form method="post" action="../../index.html" class="inline">
+                <input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa">
+                <input type="hidden" name="status" value="Cancelled">
+                <button class="btn btn-danger btn-sm" type="submit">ملغي</button>
+              </form></td>
+          </tr><tr>
+            <td>الاثنين، ٢٨ ديسمبر ٢٠٢٦، ١٠:٠٠ ص</td>
+            <td><strong>Kia Seltos</strong><div class="muted small"><bdi class="stock">AH-0022</bdi></div></td>
+            <td>نورهان عادل</td>
+            <td>الصيانة الأولى عند ١,٠٠٠ كم</td>
+            <td>أوتو هب الجيزة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ١,٢٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>السبت، ٢٦ ديسمبر ٢٠٢٦، ٨:٠٠ ص</td>
+            <td><strong>Toyota Land Cruiser</strong><div class="muted small"><bdi class="stock">AH-0025</bdi></div></td>
+            <td>حسن علي</td>
+            <td>فحص ما قبل التسليم</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ١,٨٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الاثنين، ٢١ ديسمبر ٢٠٢٦، ٣:٠٠ م</td>
+            <td><strong>Toyota Fortuner</strong><div class="muted small"><bdi class="stock">AH-0020</bdi></div></td>
+            <td>منى خالد</td>
+            <td>فحص العفشة والجلبات</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٧,٢٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الاثنين، ١٤ ديسمبر ٢٠٢٦، ٩:٠٠ ص</td>
+            <td><strong>BMW X3</strong><div class="muted small"><bdi class="stock">AH-0013</bdi></div></td>
+            <td>داليا فتحي</td>
+            <td>صيانة التكييف وشحن الفريون</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-cancelled">ملغي</span></td>
+            <td class="num">ج.م ٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>السبت، ١٢ ديسمبر ٢٠٢٦، ١٠:٠٠ ص</td>
+            <td><strong>Mercedes-Benz C180</strong><div class="muted small"><bdi class="stock">AH-0014</bdi></div></td>
+            <td>أحمد سمير</td>
+            <td>تحديث السوفتوير وفحص شامل</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٣,٦٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الأربعاء، ٢٥ نوفمبر ٢٠٢٦، ٢:٠٠ م</td>
+            <td><strong>Toyota Corolla</strong><div class="muted small"><bdi class="stock">AH-0001</bdi></div></td>
+            <td>أحمد سمير</td>
+            <td>تغيير أربع إطارات</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٩,٨٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الأحد، ٢٢ نوفمبر ٢٠٢٦، ١٢:٠٠ ص</td>
+            <td><strong>Mercedes-Benz GLC 300</strong><div class="muted small"><bdi class="stock">AH-3044</bdi></div></td>
+            <td>عمر شريف</td>
+            <td>صيانة دورية كاملة</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٣,٢٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الجمعة، ٢٠ نوفمبر ٢٠٢٦، ١:٠٠ م</td>
+            <td><strong>Nissan Sunny</strong><div class="muted small"><bdi class="stock">AH-0007</bdi></div></td>
+            <td>داليا فتحي</td>
+            <td>تغيير زيت</td>
+            <td>أوتو هب الجيزة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ١,٦٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الثلاثاء، ١٠ نوفمبر ٢٠٢٦، ٩:٠٠ ص</td>
+            <td><strong>Kia Sportage</strong><div class="muted small"><bdi class="stock">AH-0005</bdi></div></td>
+            <td>حسن علي</td>
+            <td>صيانة دورية عند ١٥,٠٠٠ كم</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٥,٤٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الأربعاء، ٢١ أكتوبر ٢٠٢٦، ١٢:٠٠ م</td>
+            <td><strong>Hyundai Elantra</strong><div class="muted small"><bdi class="stock">AH-0003</bdi></div></td>
+            <td>منى خالد</td>
+            <td>تغيير زيت وفلتر</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٢,١٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الأحد، ١١ أكتوبر ٢٠٢٦، ١١:٠٠ ص</td>
+            <td><strong>BMW 320i</strong><div class="muted small"><bdi class="stock">AH-0012</bdi></div></td>
+            <td>طارق نبيل</td>
+            <td>ضبط الزوايا والترصيص</td>
+            <td>أوتو هب القاهرة</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٢,٨٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr><tr>
+            <td>الاثنين، ٢١ سبتمبر ٢٠٢٦، ٩:٠٠ ص</td>
+            <td><strong>Toyota Corolla</strong><div class="muted small"><bdi class="stock">AH-0001</bdi></div></td>
+            <td>أحمد سمير</td>
+            <td>صيانة دورية عند ٢٠,٠٠٠ كم</td>
+            <td>أوتو هب الإسكندرية</td>
+            <td><span class="pill pill-completed">مكتمل</span></td>
+            <td class="num">ج.م ٤,٢٠٠</td>
+            <td class="row-actions"><a class="btn btn-ghost btn-sm" href="../../index.html">أمر شغل</a><span class="muted small">بدون إجراء</span></td>
+          </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <p class="muted small">السيارة تكون "في الصيانة" طالما فيه شغل مجدول أو جاري، وترجع لحالتها السابقة لما الشغل يخلص.</p>
+    <p class="page-refreshed muted small"><span class="status-where">كل الفروع · مدير النظام</span> &middot; <span>البيانات محدّثة لغاية</span> <strong>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٣٠ م</strong></p>
+  </main>
+</div>
+<div class="install-prompt" data-install-prompt hidden>
+  <div class="install-prompt-copy">
+    <strong>ثبّت أوتو هب</strong>
+    <span class="muted">خلي المعرض على شاشتك الرئيسية، بضغطة واحدة.</span>
+  </div>
+  <div class="install-prompt-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-install-accept>تثبيت</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-install-dismiss>مش دلوقتي</button>
+  </div>
+</div>
+<script src="../../app.js" defer></script>
+<script src="../../demo.js"></script></body>
+</html>

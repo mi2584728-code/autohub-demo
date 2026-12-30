@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم · لوحة الموظفين · أوتو هب</title>
+<meta name="description" content="كل الفروع في نظرة واحدة">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أوتو هب">
+<meta property="og:title" content="لوحة التحكم · أوتو هب">
+<meta property="og:description" content="كل الفروع في نظرة واحدة">
+<meta property="og:url" content="http://127.0.0.1:3311/staff">
+<meta property="og:image" content="http://127.0.0.1:3311/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="١٢٠٠">
+<meta property="og:image:height" content="٦٣٠">
+<meta property="og:image:alt" content="أوتو هب - معرض سيارات">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="لوحة التحكم · أوتو هب">
+<meta name="twitter:description" content="كل الفروع في نظرة واحدة">
+<meta name="twitter:image" content="http://127.0.0.1:3311/og-image.png">
+<link rel="canonical" href="./index.html">
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أوتو هب">
+</head>
+<body class="app">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<div class="cold-start" role="status"><span>السيرفر كان لسه صاحي، فالصفحة دي يمكن خدت لحظة. اللي بعدها سريع على طول.</span></div>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo logo-light" href="../index.html">
+      <span class="logo-mark">AH</span>
+      <span class="logo-text"><span class="logo-name">أوتو<span>هب</span></span><small>لوحة الموظفين</small></span>
+    </a>
+    <form class="side-search" method="get" action="../index.html" role="search">
+      <input class="input input-sm" type="search" name="q" value="" placeholder="لوحة أو موديل أو تليفون" aria-label="ابحث في السيارات والعملاء والقطع">
+      <button class="btn btn-sm" type="submit">بحث</button>
+    </form>
+    <button class="side-toggle" type="button" data-side-toggle aria-expanded="false" aria-controls="side-nav">القائمة</button>
+    <div class="side-nav" id="side-nav">
+      <p class="side-title">مساحة العمل</p>
+      <a class="side-link active" href="./index.html">
+      <span class="side-dot"></span>لوحة التحكم</a><a class="side-link" href="./activity/index.html">
+      <span class="side-dot"></span>النشاط</a><a class="side-link" href="./stock-ageing/index.html">
+      <span class="side-dot"></span>أعمار المخزون</a><a class="side-link" href="./data-health/index.html">
+      <span class="side-dot"></span>صحة البيانات</a><a class="side-link" href="./roles/index.html">
+      <span class="side-dot"></span>الأدوار</a><a class="side-link" href="./guide/index.html">
+      <span class="side-dot"></span>دلائل الاستخدام</a><a class="side-link" href="../password/index.html">
+      <span class="side-dot"></span>كلمة السر</a><a class="side-link" href="./cars/index.html">
+      <span class="side-dot"></span>السيارات</a><a class="side-link" href="./cars/deleted/index.html">
+      <span class="side-dot"></span>السيارات المحذوفة</a><a class="side-link" href="./test-drives/index.html">
+      <span class="side-dot"></span>تجارب القيادة</a><a class="side-link" href="./sales/index.html">
+      <span class="side-dot"></span>المبيعات</a><a class="side-link" href="./maintenance/index.html">
+      <span class="side-dot"></span>الصيانة</a><a class="side-link" href="./reminders/index.html">
+      <span class="side-dot"></span>تذكيرات الصيانة</a><a class="side-link" href="./inventory/index.html">
+      <span class="side-dot"></span>المخزون</a><a class="side-link" href="./suppliers/index.html">
+      <span class="side-dot"></span>الموردون</a><a class="side-link" href="./purchase-orders/index.html">
+      <span class="side-dot"></span>أوامر الشراء</a><a class="side-link" href="./compliance/index.html">
+      <span class="side-dot"></span>التأمين</a><a class="side-link" href="./cancellations/index.html">
+      <span class="side-dot"></span>الإلغاءات</a><a class="side-link" href="./customers/index.html">
+      <span class="side-dot"></span>العملاء</a><a class="side-link" href="./calendar/index.html">
+      <span class="side-dot"></span>المواعيد</a><a class="side-link" href="./wall/index.html">
+      <span class="side-dot"></span>شاشة العرض</a><a class="side-link" href="./templates/index.html">
+      <span class="side-dot"></span>قوالب الرسائل</a><a class="side-link" href="./reports/index.html">
+      <span class="side-dot"></span>التقارير</a><a class="side-link" href="./analytics/index.html">
+      <span class="side-dot"></span>التحليلات</a><a class="side-link" href="./requests/index.html">
+      <span class="side-dot"></span>طلبات العملاء</a><a class="side-link" href="./chat/index.html">
+      <span class="side-dot"></span>صندوق المحادثات</a><a class="side-link" href="./payments/index.html">
+      <span class="side-dot"></span>تحويلات العربون</a><a class="side-link" href="./messages/index.html">
+      <span class="side-dot"></span>صندوق الرسائل</a><a class="side-link" href="./owner/index.html">
+      <span class="side-dot"></span>لوحة المالك</a><a class="side-link" href="./integrations/index.html">
+      <span class="side-dot"></span>الربط بالخدمات</a><a class="side-link" href="../sessions/index.html">
+      <span class="side-dot"></span>الأجهزة المسجلة</a>
+      <p class="side-title">الإدارة</p><a class="side-link" href="../admin/users/index.html">
+      <span class="side-dot"></span>المستخدمون</a><a class="side-link" href="../admin/branches/index.html">
+      <span class="side-dot"></span>الفروع</a><a class="side-link" href="../admin/activity/index.html">
+      <span class="side-dot"></span>سجل النشاط</a><a class="side-link" href="../admin/exports/index.html">
+      <span class="side-dot"></span>التصدير</a><a class="side-link" href="../admin/backups/index.html">
+      <span class="side-dot"></span>النسخ الاحتياطية</a><a class="side-link" href="../admin/demo/index.html">
+      <span class="side-dot"></span>بيانات العرض</a><a class="side-link" href="../admin/settings/index.html">
+      <span class="side-dot"></span>الإعدادات</a><a class="side-link" href="../admin/security/index.html">
+      <span class="side-dot"></span>الأمان</a><a class="side-link" href="../admin/status/index.html">
+      <span class="side-dot"></span>الحالة</a>
+      <p class="side-title">لتقرير الواجب</p><a class="side-link" href="./schema/index.html">
+      <span class="side-dot"></span>تصميم قاعدة البيانات</a><a class="side-link" href="./api/index.html">
+      <span class="side-dot"></span>واجهة للمبرمجين</a><a class="side-link" href="./changelog/index.html">
+      <span class="side-dot"></span>سجل التغييرات</a><a class="side-link" href="./handover/index.html">
+      <span class="side-dot"></span>ملف التسليم</a>
+    </div>
+    <a class="side-user" href="./profile/index.html" title="ملفي">
+      <span class="avatar avatar-dark">م.إ</span>
+      <div>
+        <p class="side-user-name">Mohamed Ibrahem</p>
+        <p class="side-user-role">مدير النظام</p>
+      </div>
+    </a>
+    <form method="post" action="../index.html" class="side-logout"><input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa"><button class="btn btn-link btn-link-light" type="submit">تسجيل الخروج</button></form>
+    <div class="prefs">
+    <a class="pref-btn" href="../index.html" title="تغيير اللغة">إنجليزي</a>
+    <a class="pref-btn" href="../index.html" title="تغيير الوضع">ليلي</a>
+  </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <header class="main-head">
+      <div>
+        <h1>لوحة التحكم</h1>
+        <p class="muted">كل الفروع في نظرة واحدة</p>
+      </div>
+      <div class="main-actions"><form class="branch-pick staff-branch-pick" method="get" action="../index.html">
+      <input type="hidden" name="next" value="/staff">
+      <select name="branch" aria-label="الفرع اللي هتشتغل فيه" data-branch-pick><option value="" selected>كل الفروع</option><option value="5">أوتو هب ٦ أكتوبر</option><option value="1">أوتو هب الإسكندرية</option><option value="2">أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <noscript><button class="pref-btn" type="submit">اعرض</button></noscript>
+    </form><a class="btn btn-primary" href="./sales/new/index.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> سجّل بيعة</a>
+                <a class="btn btn-ghost" href="./cars/new/index.html">إضافة سيارة</a></div>
+    </header>
+    
+    
+    
+  <section class="card duty-card">
+    <div class="card-head"><h2>مين في الخدمة دلوقتي</h2>
+      <form method="post" action="../index.html" class="inline"><input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa"><button class="btn btn-primary btn-sm" type="submit">أنا في الخدمة</button></form>
+    </div>
+    <p class="muted">مفيش حد في الخدمة دلوقتي. الزرار اللي فوق بيحط اسمك هنا.</p>
+  </section>
+  <section class="card"><div class="card-head"><h2>ملاحظة شيفت النهاردة</h2><span class="muted small">مفيش حاجة مكتوبة</span></div>
+           <p class="muted small">مفيش حاجة النهاردة. <a href="./shift-note/index.html">اكتب الملاحظة اللي الشيفت اللي بعده يشوفها</a>.</p></section>
+  <section class="card count-due">
+    <div class="card-head"><h2>الجرد مستني</h2><span class="muted small">٥ مستنيين جرد</span></div>
+    <ul class="count-history">
+      <li><strong>أوتو هب ٦ أكتوبر</strong>
+        <span class="muted small">الفرع ده لسه ما اتجردش ولا مرة.</span>
+        <a class="btn btn-ghost btn-sm" href="./inventory/count/q-branch-5/index.html">اعمل الجرد</a></li><li><strong>أوتو هب الإسكندرية</strong>
+        <span class="muted small">الفرع ده لسه ما اتجردش ولا مرة.</span>
+        <a class="btn btn-ghost btn-sm" href="./inventory/count/q-branch-1/index.html">اعمل الجرد</a></li><li><strong>أوتو هب القاهرة</strong>
+        <span class="muted small">الفرع ده لسه ما اتجردش ولا مرة.</span>
+        <a class="btn btn-ghost btn-sm" href="./inventory/count/q-branch-2/index.html">اعمل الجرد</a></li><li><strong>أوتو هب الجيزة</strong>
+        <span class="muted small">الفرع ده لسه ما اتجردش ولا مرة.</span>
+        <a class="btn btn-ghost btn-sm" href="./inventory/count/q-branch-3/index.html">اعمل الجرد</a></li><li><strong>أوتو هب القاهرة الجديدة</strong>
+        <span class="muted small">الفرع ده لسه ما اتجردش ولا مرة.</span>
+        <a class="btn btn-ghost btn-sm" href="./inventory/count/q-branch-4/index.html">اعمل الجرد</a></li>
+    </ul>
+  </section>
+  <section class="card briefing">
+    <div class="card-head"><h2>النهارده لحد دلوقتي</h2><span class="muted small">٣٠ ديسمبر ٢٠٢٦</span></div>
+    <ul class="briefing-list">
+      <li><strong>٢</strong><span>عربيات اتباعت النهارده<em>٠ اتباعوا امبارح</em></span></li>
+      <li><strong>٠</strong><span>طلبات شراء النهارده<em>سألوا عن عربية من نص الليل</em></span></li>
+      <li><strong>٠</strong><span>تجارب قيادة اتحجزت النهارده<em>على تقويم المكتب</em></span></li>
+      <li><strong>٠</strong><span>شغل صيانة في جدول النهارده<em>عربيات في الورشة النهارده</em></span></li>
+      <li><strong>١٠</strong><span>مستني المكتب<em>طلبات وتجارب محتاجة تأكيد</em></span></li>
+    </ul>
+    <p class="muted small">كل رقم بيعد يوم القاهرة، من نص الليل لنص الليل، للفرع اللي انت فيه.</p>
+  </section>
+
+  <div class="stat-row">
+    <div class="stat"><span class="stat-label">متاحة</span><strong>٣٠٢٨</strong><span class="muted small">سيارة في المخزون</span></div>
+    <div class="stat"><span class="stat-label">محجوزة</span><strong>٥</strong><span class="muted small">محجوزة لعميل</span></div>
+    <div class="stat"><span class="stat-label">في الصيانة</span><strong>٥</strong><span class="muted small">في الورشة</span></div>
+    <div class="stat"><span class="stat-label">مبيعات هذا الشهر</span><strong>٧</strong><span class="muted small">ج.م ١٩,١٥٠,٠٠٠</span></div>
+    <div class="stat"><span class="stat-label">طلبات الشراء</span><strong>٧</strong><span class="muted small">في انتظار التأكيد</span></div>
+    <div class="stat"><span class="stat-label">تجارب قيد التأكيد</span><strong>٣</strong><span class="muted small">في انتظار موعد</span></div>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><h2>مسار البيع</h2></div>
+    <ol class="funnel">
+      <li class="funnel-step"><span class="funnel-count">٨</span><span class="funnel-label">سأل عن عربية</span></li>
+      <li class="funnel-step"><span class="funnel-count">٦</span><span class="funnel-label">حجز تجربة قيادة <em>٧٥% من اللي سألوا</em></span></li>
+      <li class="funnel-step"><span class="funnel-count">٦</span><span class="funnel-label">اتشرت في <em>٧٥% من اللي سألوا</em></span></li>
+    </ol>
+    <p class="muted small">كل خطوة بتعدّ عملاء مش حجوزات، فمستحيل خطوة تطلع أكبر من اللي قبلها. واحد اشترى من غير تجربة قيادة.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>المخزون حسب الفرع</h2></div>
+    <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>الفرع</th><th>متاحة</th><th>محجوزة</th><th>الورشة</th><th>الإجمالي</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-label="الفرع">أوتو هب ٦ أكتوبر</td>
+          <td data-label="متاحة" class="num">٦٠٤</td>
+          <td data-label="محجوزة" class="num">٠</td>
+          <td data-label="الورشة" class="num">٠</td>
+          <td data-label="الإجمالي" class="num">٦٠٤</td>
+        </tr><tr>
+          <td data-label="الفرع">أوتو هب الإسكندرية</td>
+          <td data-label="متاحة" class="num">٦٠٧</td>
+          <td data-label="محجوزة" class="num">٢</td>
+          <td data-label="الورشة" class="num">٢</td>
+          <td data-label="الإجمالي" class="num">٦١٣</td>
+        </tr><tr>
+          <td data-label="الفرع">أوتو هب القاهرة</td>
+          <td data-label="متاحة" class="num">٦٠٥</td>
+          <td data-label="محجوزة" class="num">٢</td>
+          <td data-label="الورشة" class="num">١</td>
+          <td data-label="الإجمالي" class="num">٦١٢</td>
+        </tr><tr>
+          <td data-label="الفرع">أوتو هب الجيزة</td>
+          <td data-label="متاحة" class="num">٦٠٧</td>
+          <td data-label="محجوزة" class="num">١</td>
+          <td data-label="الورشة" class="num">٢</td>
+          <td data-label="الإجمالي" class="num">٦١٢</td>
+        </tr><tr>
+          <td data-label="الفرع">أوتو هب القاهرة الجديدة</td>
+          <td data-label="متاحة" class="num">٦٠٥</td>
+          <td data-label="محجوزة" class="num">٠</td>
+          <td data-label="الورشة" class="num">٠</td>
+          <td data-label="الإجمالي" class="num">٦٠٥</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>محتاج متابعة</h2></div>
+    <ul class="notice-list">
+      <li><a class="notice notice-warn" href="./cars/q-status-Reserved/index.html">٥ سيارة محجوزة ولم تُبَع. تابع قبل ما العميل يمشي.</a></li><li><a class="notice notice-danger" href="./compliance/index.html">٢ سيارة تأمينها أو ترخيصها منتهي.</a></li>
+    </ul>
+  </section>
+
+  
+
+  <div class="chart-row">
+    <figure class="card chart-card">
+    <figcaption class="card-head"><h2>المبيعات حسب الفرع</h2></figcaption>
+    <ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">٥</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الإسكندرية</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:80%"></span></span>
+        <span class="hbar-value">٤</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الجيزة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:80%"></span></span>
+        <span class="hbar-value">٤</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة الجديدة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب ٦ أكتوبر</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li></ul>
+    
+  </figure>
+    <figure class="card chart-card">
+    <figcaption class="card-head"><h2>أفضل الموديلات</h2></figcaption>
+    <div class="donut">
+    <svg viewBox="0 0 200 200" width="190" height="190" role="img" aria-label="رسم بياني دائري">
+      <g transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="62" fill="none"
+        stroke="#1f5eff" stroke-width="26"
+        stroke-dasharray="77.91 311.65"
+        stroke-dashoffset="0.00"></circle><circle cx="100" cy="100" r="62" fill="none"
+        stroke="#6b3fc4" stroke-width="26"
+        stroke-dasharray="77.91 311.65"
+        stroke-dashoffset="-77.91"></circle><circle cx="100" cy="100" r="62" fill="none"
+        stroke="#0e8f4f" stroke-width="26"
+        stroke-dasharray="77.91 311.65"
+        stroke-dashoffset="-155.82"></circle><circle cx="100" cy="100" r="62" fill="none"
+        stroke="#e08b12" stroke-width="26"
+        stroke-dasharray="77.91 311.65"
+        stroke-dashoffset="-233.73"></circle><circle cx="100" cy="100" r="62" fill="none"
+        stroke="#c62828" stroke-width="26"
+        stroke-dasharray="77.91 311.65"
+        stroke-dashoffset="-311.65"></circle></g>
+      <text class="donut-total" x="100" y="96" text-anchor="middle">٥</text>
+      <text class="donut-caption" x="100" y="118" text-anchor="middle">إجمالي</text>
+    </svg>
+    <ul class="legend"><li><span class="legend-dot" style="background:#1f5eff"></span>
+        <span class="legend-label">BMW 320i</span>
+        <span class="legend-value">١</span></li><li><span class="legend-dot" style="background:#6b3fc4"></span>
+        <span class="legend-label">BMW X3</span>
+        <span class="legend-value">١</span></li><li><span class="legend-dot" style="background:#0e8f4f"></span>
+        <span class="legend-label">Fiat Tipo</span>
+        <span class="legend-value">١</span></li><li><span class="legend-dot" style="background:#e08b12"></span>
+        <span class="legend-label">Hyundai Elantra</span>
+        <span class="legend-value">١</span></li><li><span class="legend-dot" style="background:#c62828"></span>
+        <span class="legend-label">Kia Seltos</span>
+        <span class="legend-value">١</span></li></ul>
+  </div>
+    <p class="muted small chart-note">نسبة العربيات اللي اتباعت، لكل موديل.</p>
+  </figure>
+    <figure class="card chart-card">
+    <figcaption class="card-head"><h2>تكلفة الصيانة حسب الفرع</h2></figcaption>
+    <ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الإسكندرية</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">٢٦,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:91%"></span></span>
+        <span class="hbar-value">٢٣,٧٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الجيزة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:54%"></span></span>
+        <span class="hbar-value">١٤,١٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة الجديدة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب ٦ أكتوبر</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li></ul>
+    
+  </figure>
+  </div>
+
+  <div class="grid-2">
+    <section class="card">
+      <div class="card-head"><h2>تجارب القيادة القادمة</h2><a class="link" href="./test-drives/index.html">مفتوح</a></div>
+      <div class="table-wrap"><table class="data"><thead><tr><th>الوقت</th><th>السيارة</th><th>عميل</th><th>الحالة</th></tr></thead><tbody><tr>
+            <td>الجمعة، ١ يناير ٢٠٢٧، ١١:٠٠ ص</td>
+            <td><strong>Hyundai Tucson</strong><div class="muted small">أوتو هب القاهرة</div></td>
+            <td>منى خالد</td>
+            <td><span class="pill pill-confirmed">مؤكد</span></td>
+          </tr><tr>
+            <td>السبت، ٢ يناير ٢٠٢٧، ٤:٠٠ م</td>
+            <td><strong>Hyundai Accent</strong><div class="muted small">أوتو هب الإسكندرية</div></td>
+            <td>حسن علي</td>
+            <td><span class="pill pill-confirmed">مؤكد</span></td>
+          </tr><tr>
+            <td>الأحد، ٣ يناير ٢٠٢٧، ١٢:٠٠ م</td>
+            <td><strong>Kia Cerato</strong><div class="muted small">أوتو هب الإسكندرية</div></td>
+            <td>أحمد سمير</td>
+            <td><span class="pill pill-pending">معلق</span></td>
+          </tr><tr>
+            <td>الخميس، ٧ يناير ٢٠٢٧، ١١:٠٠ ص</td>
+            <td><strong>Renault Megane</strong><div class="muted small">أوتو هب الإسكندرية</div></td>
+            <td>أحمد سمير</td>
+            <td><span class="pill pill-pending">معلق</span></td>
+          </tr><tr>
+            <td>السبت، ٩ يناير ٢٠٢٧، ١٠:٠٠ ص</td>
+            <td><strong>Chevrolet Captiva</strong><div class="muted small">أوتو هب الجيزة</div></td>
+            <td>داليا فتحي</td>
+            <td><span class="pill pill-pending">معلق</span></td>
+          </tr></tbody></table></div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>أعمال صيانة مفتوحة</h2><a class="link" href="./maintenance/index.html">مفتوح</a></div>
+      <div class="table-wrap"><table class="data"><thead><tr><th>الوقت</th><th>السيارة</th><th>عميل</th><th>الحالة</th></tr></thead><tbody><tr>
+            <td>الثلاثاء، ٢٩ ديسمبر ٢٠٢٦، ١٠:٠٠ ص</td>
+            <td><strong>Skoda Octavia</strong></td>
+            <td>نورهان عادل</td>
+            <td><span class="pill pill-in-progress">قيد التنفيذ</span></td>
+          </tr><tr>
+            <td>الجمعة، ١ يناير ٢٠٢٧، ١٠:٠٠ ص</td>
+            <td><strong>Toyota Corolla</strong></td>
+            <td>أحمد سمير</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+          </tr><tr>
+            <td>السبت، ٢ يناير ٢٠٢٧، ٩:٠٠ ص</td>
+            <td><strong>BMW 320i</strong></td>
+            <td>طارق نبيل</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+          </tr><tr>
+            <td>الاثنين، ٤ يناير ٢٠٢٧، ١١:٠٠ ص</td>
+            <td><strong>Nissan Sunny</strong></td>
+            <td>داليا فتحي</td>
+            <td><span class="pill pill-scheduled">مجدول</span></td>
+          </tr></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><h2>أحدث المبيعات</h2><a class="link" href="./sales/index.html">مفتوح</a></div>
+    <div class="table-wrap"><table class="data"><thead><tr><th>التاريخ</th><th>السيارة</th><th>عميل</th><th>باعها</th><th class="num">القيمة</th></tr></thead><tbody><tr>
+            <td>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ٣:٠٠ م</td>
+            <td><strong>Fiat Tipo</strong></td>
+            <td>حسن علي</td>
+            <td>يوسف هاني</td>
+            <td class="num">ج.م ٦٩٠,٠٠٠</td>
+          </tr><tr>
+            <td>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٠٠ م</td>
+            <td><strong>BMW X3</strong></td>
+            <td>طارق نبيل</td>
+            <td>عمر شريف</td>
+            <td class="num">ج.م ٤,٤٥٠,٠٠٠</td>
+          </tr><tr>
+            <td>الاثنين، ٢٨ ديسمبر ٢٠٢٦، ٤:٠٠ م</td>
+            <td><strong>Kia Seltos</strong></td>
+            <td>نورهان عادل</td>
+            <td>يوسف هاني</td>
+            <td class="num">ج.م ١,٤٠٠,٠٠٠</td>
+          </tr><tr>
+            <td>الأحد، ٢٧ ديسمبر ٢٠٢٦، ٥:٠٠ م</td>
+            <td><strong>MG HS</strong></td>
+            <td>داليا فتحي</td>
+            <td>كريم عادل</td>
+            <td class="num">ج.م ١,٣٥٠,٠٠٠</td>
+          </tr><tr>
+            <td>الجمعة، ٢٥ ديسمبر ٢٠٢٦، ٢:٠٠ م</td>
+            <td><strong>Toyota Land Cruiser</strong></td>
+            <td>حسن علي</td>
+            <td>سلمى يوسف</td>
+            <td class="num">ج.م ٦,٧٠٠,٠٠٠</td>
+          </tr><tr>
+            <td>الجمعة، ١٨ ديسمبر ٢٠٢٦، ٧:٠٠ م</td>
+            <td><strong>Toyota Fortuner</strong></td>
+            <td>منى خالد</td>
+            <td>عمر شريف</td>
+            <td class="num">ج.م ٣,١٠٠,٠٠٠</td>
+          </tr></tbody></table></div>
+  </section>
+    <p class="page-refreshed muted small"><span class="status-where">كل الفروع · مدير النظام</span> &middot; <span>البيانات محدّثة لغاية</span> <strong>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٣٠ م</strong></p>
+  </main>
+</div>
+<div class="install-prompt" data-install-prompt hidden>
+  <div class="install-prompt-copy">
+    <strong>ثبّت أوتو هب</strong>
+    <span class="muted">خلي المعرض على شاشتك الرئيسية، بضغطة واحدة.</span>
+  </div>
+  <div class="install-prompt-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-install-accept>تثبيت</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-install-dismiss>مش دلوقتي</button>
+  </div>
+</div>
+<script src="../app.js" defer></script>
+<script src="../demo.js"></script></body>
+</html>

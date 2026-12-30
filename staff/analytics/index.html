@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>التحليلات · لوحة الموظفين · أوتو هب</title>
+<meta name="description" content="ما شاهده العملاء">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أوتو هب">
+<meta property="og:title" content="التحليلات · أوتو هب">
+<meta property="og:description" content="ما شاهده العملاء">
+<meta property="og:url" content="http://127.0.0.1:3311/staff/analytics">
+<meta property="og:image" content="http://127.0.0.1:3311/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="١٢٠٠">
+<meta property="og:image:height" content="٦٣٠">
+<meta property="og:image:alt" content="أوتو هب - معرض سيارات">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="التحليلات · أوتو هب">
+<meta name="twitter:description" content="ما شاهده العملاء">
+<meta name="twitter:image" content="http://127.0.0.1:3311/og-image.png">
+<link rel="canonical" href="./index.html">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="apple-touch-icon" href="../../icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أوتو هب">
+</head>
+<body class="app">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<div class="cold-start" role="status"><span>السيرفر كان لسه صاحي، فالصفحة دي يمكن خدت لحظة. اللي بعدها سريع على طول.</span></div>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo logo-light" href="../../index.html">
+      <span class="logo-mark">AH</span>
+      <span class="logo-text"><span class="logo-name">أوتو<span>هب</span></span><small>لوحة الموظفين</small></span>
+    </a>
+    <form class="side-search" method="get" action="../../index.html" role="search">
+      <input class="input input-sm" type="search" name="q" value="" placeholder="لوحة أو موديل أو تليفون" aria-label="ابحث في السيارات والعملاء والقطع">
+      <button class="btn btn-sm" type="submit">بحث</button>
+    </form>
+    <button class="side-toggle" type="button" data-side-toggle aria-expanded="false" aria-controls="side-nav">القائمة</button>
+    <div class="side-nav" id="side-nav">
+      <p class="side-title">مساحة العمل</p>
+      <a class="side-link" href="../index.html">
+      <span class="side-dot"></span>لوحة التحكم</a><a class="side-link" href="../activity/index.html">
+      <span class="side-dot"></span>النشاط</a><a class="side-link" href="../stock-ageing/index.html">
+      <span class="side-dot"></span>أعمار المخزون</a><a class="side-link" href="../data-health/index.html">
+      <span class="side-dot"></span>صحة البيانات</a><a class="side-link" href="../roles/index.html">
+      <span class="side-dot"></span>الأدوار</a><a class="side-link" href="../guide/index.html">
+      <span class="side-dot"></span>دلائل الاستخدام</a><a class="side-link" href="../../password/index.html">
+      <span class="side-dot"></span>كلمة السر</a><a class="side-link" href="../cars/index.html">
+      <span class="side-dot"></span>السيارات</a><a class="side-link" href="../cars/deleted/index.html">
+      <span class="side-dot"></span>السيارات المحذوفة</a><a class="side-link" href="../test-drives/index.html">
+      <span class="side-dot"></span>تجارب القيادة</a><a class="side-link" href="../sales/index.html">
+      <span class="side-dot"></span>المبيعات</a><a class="side-link" href="../maintenance/index.html">
+      <span class="side-dot"></span>الصيانة</a><a class="side-link" href="../reminders/index.html">
+      <span class="side-dot"></span>تذكيرات الصيانة</a><a class="side-link" href="../inventory/index.html">
+      <span class="side-dot"></span>المخزون</a><a class="side-link" href="../suppliers/index.html">
+      <span class="side-dot"></span>الموردون</a><a class="side-link" href="../purchase-orders/index.html">
+      <span class="side-dot"></span>أوامر الشراء</a><a class="side-link" href="../compliance/index.html">
+      <span class="side-dot"></span>التأمين</a><a class="side-link" href="../cancellations/index.html">
+      <span class="side-dot"></span>الإلغاءات</a><a class="side-link" href="../customers/index.html">
+      <span class="side-dot"></span>العملاء</a><a class="side-link" href="../calendar/index.html">
+      <span class="side-dot"></span>المواعيد</a><a class="side-link" href="../wall/index.html">
+      <span class="side-dot"></span>شاشة العرض</a><a class="side-link" href="../templates/index.html">
+      <span class="side-dot"></span>قوالب الرسائل</a><a class="side-link" href="../reports/index.html">
+      <span class="side-dot"></span>التقارير</a><a class="side-link active" href="./index.html">
+      <span class="side-dot"></span>التحليلات</a><a class="side-link" href="../requests/index.html">
+      <span class="side-dot"></span>طلبات العملاء</a><a class="side-link" href="../chat/index.html">
+      <span class="side-dot"></span>صندوق المحادثات</a><a class="side-link" href="../payments/index.html">
+      <span class="side-dot"></span>تحويلات العربون</a><a class="side-link" href="../messages/index.html">
+      <span class="side-dot"></span>صندوق الرسائل</a><a class="side-link" href="../owner/index.html">
+      <span class="side-dot"></span>لوحة المالك</a><a class="side-link" href="../integrations/index.html">
+      <span class="side-dot"></span>الربط بالخدمات</a><a class="side-link" href="../../sessions/index.html">
+      <span class="side-dot"></span>الأجهزة المسجلة</a>
+      <p class="side-title">الإدارة</p><a class="side-link" href="../../admin/users/index.html">
+      <span class="side-dot"></span>المستخدمون</a><a class="side-link" href="../../admin/branches/index.html">
+      <span class="side-dot"></span>الفروع</a><a class="side-link" href="../../admin/activity/index.html">
+      <span class="side-dot"></span>سجل النشاط</a><a class="side-link" href="../../admin/exports/index.html">
+      <span class="side-dot"></span>التصدير</a><a class="side-link" href="../../admin/backups/index.html">
+      <span class="side-dot"></span>النسخ الاحتياطية</a><a class="side-link" href="../../admin/demo/index.html">
+      <span class="side-dot"></span>بيانات العرض</a><a class="side-link" href="../../admin/settings/index.html">
+      <span class="side-dot"></span>الإعدادات</a><a class="side-link" href="../../admin/security/index.html">
+      <span class="side-dot"></span>الأمان</a><a class="side-link" href="../../admin/status/index.html">
+      <span class="side-dot"></span>الحالة</a>
+      <p class="side-title">لتقرير الواجب</p><a class="side-link" href="../schema/index.html">
+      <span class="side-dot"></span>تصميم قاعدة البيانات</a><a class="side-link" href="../api/index.html">
+      <span class="side-dot"></span>واجهة للمبرمجين</a><a class="side-link" href="../changelog/index.html">
+      <span class="side-dot"></span>سجل التغييرات</a><a class="side-link" href="../handover/index.html">
+      <span class="side-dot"></span>ملف التسليم</a>
+    </div>
+    <a class="side-user" href="../profile/index.html" title="ملفي">
+      <span class="avatar avatar-dark">م.إ</span>
+      <div>
+        <p class="side-user-name">Mohamed Ibrahem</p>
+        <p class="side-user-role">مدير النظام</p>
+      </div>
+    </a>
+    <form method="post" action="../../index.html" class="side-logout"><input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa"><button class="btn btn-link btn-link-light" type="submit">تسجيل الخروج</button></form>
+    <div class="prefs">
+    <a class="pref-btn" href="../../index.html" title="تغيير اللغة">إنجليزي</a>
+    <a class="pref-btn" href="../../index.html" title="تغيير الوضع">ليلي</a>
+  </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <header class="main-head">
+      <div>
+        <h1>التحليلات</h1>
+        <p class="muted">ما شاهده العملاء</p>
+      </div>
+      <div class="main-actions"><form class="branch-pick staff-branch-pick" method="get" action="../../index.html">
+      <input type="hidden" name="next" value="/staff/analytics">
+      <select name="branch" aria-label="الفرع اللي هتشتغل فيه" data-branch-pick><option value="" selected>كل الفروع</option><option value="5">أوتو هب ٦ أكتوبر</option><option value="1">أوتو هب الإسكندرية</option><option value="2">أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <noscript><button class="pref-btn" type="submit">اعرض</button></noscript>
+    </form></div>
+    </header>
+    
+    
+    
+  <div class="stat-row">
+    <div class="stat"><p class="stat-label">المشاهدات في آخر ٧ أيام</p><p class="stat-value">٤٧</p></div>
+    <div class="stat"><p class="stat-label">إجمالي المشاهدات</p><p class="stat-value">٤٧</p></div>
+    <div class="stat"><p class="stat-label">أكثر يوم نشاطاً</p><p class="stat-value stat-value-sm">الأحد، ٢٧ · ٨ مشاهدة</p></div>
+  </div>
+
+  <figure class="card chart-card">
+    <figcaption class="card-head"><h2>المشاهدات خلال آخر سبعة أيام</h2></figcaption>
+    <div class="chart chart-wide"><svg viewBox="0 0 520 206" preserveAspectRatio="xMidYMid meet" role="img" aria-label="رسم بياني بالأعمدة">
+    <line class="chart-axis" x1="6" y1="154" x2="514" y2="154"></line>
+    <g>
+        <rect x="6.0" y="64.0" width="64.0" height="90.0" rx="5" fill="var(--accent)" opacity="0.88"></rect>
+        <text class="chart-value" x="38.0" y="57.0" text-anchor="middle">٦</text>
+        <text class="chart-label" x="38.0" y="180" text-anchor="middle">الخميس، ٢٤</text>
+      </g><g>
+        <rect x="80.0" y="49.0" width="64.0" height="105.0" rx="5" fill="var(--accent)" opacity="0.94"></rect>
+        <text class="chart-value" x="112.0" y="42.0" text-anchor="middle">٧</text>
+        <text class="chart-label" x="112.0" y="180" text-anchor="middle">الجمعة، ٢٥</text>
+      </g><g>
+        <rect x="154.0" y="49.0" width="64.0" height="105.0" rx="5" fill="var(--accent)" opacity="0.94"></rect>
+        <text class="chart-value" x="186.0" y="42.0" text-anchor="middle">٧</text>
+        <text class="chart-label" x="186.0" y="180" text-anchor="middle">السبت، ٢٦</text>
+      </g><g>
+        <rect x="228.0" y="34.0" width="64.0" height="120.0" rx="5" fill="var(--accent)" opacity="1.00"></rect>
+        <text class="chart-value" x="260.0" y="27.0" text-anchor="middle">٨</text>
+        <text class="chart-label" x="260.0" y="180" text-anchor="middle">الأحد، ٢٧</text>
+      </g><g>
+        <rect x="302.0" y="64.0" width="64.0" height="90.0" rx="5" fill="var(--accent)" opacity="0.88"></rect>
+        <text class="chart-value" x="334.0" y="57.0" text-anchor="middle">٦</text>
+        <text class="chart-label" x="334.0" y="180" text-anchor="middle">الاثنين، ٢٨</text>
+      </g><g>
+        <rect x="376.0" y="64.0" width="64.0" height="90.0" rx="5" fill="var(--accent)" opacity="0.88"></rect>
+        <text class="chart-value" x="408.0" y="57.0" text-anchor="middle">٦</text>
+        <text class="chart-label" x="408.0" y="180" text-anchor="middle">الثلاثاء، ٢٩</text>
+      </g><g>
+        <rect x="450.0" y="49.0" width="64.0" height="105.0" rx="5" fill="var(--accent)" opacity="0.94"></rect>
+        <text class="chart-value" x="482.0" y="42.0" text-anchor="middle">٧</text>
+        <text class="chart-label" x="482.0" y="180" text-anchor="middle">الأربعاء، ٣٠</text>
+      </g>
+  </svg></div><div class="chart-narrow"><ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">الخميس، ٢٤</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:75%"></span></span>
+        <span class="hbar-value">٦</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">الجمعة، ٢٥</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:88%"></span></span>
+        <span class="hbar-value">٧</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">السبت، ٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:88%"></span></span>
+        <span class="hbar-value">٧</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">الأحد، ٢٧</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">٨</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">الاثنين، ٢٨</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:75%"></span></span>
+        <span class="hbar-value">٦</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">الثلاثاء، ٢٩</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:75%"></span></span>
+        <span class="hbar-value">٦</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">الأربعاء، ٣٠</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:88%"></span></span>
+        <span class="hbar-value">٧</span>
+      </li></ul></div>
+    <p class="muted small chart-note">عمود لكل يوم، واليوم على اليمين. كل عمود يحسب صفحات السيارات التي فُتحت في ذلك اليوم.</p>
+  </figure>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h2>أكثر السيارات مشاهدة</h2></div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>#</th><th>السيارة</th><th class="num">مشاهدات</th><th>آخر مشاهدة</th></tr></thead>
+          <tbody><tr>
+        <td class="num">١</td>
+        <td><a href="../../index.html">Toyota Corolla</a>
+          <div class="muted small">stock <bdi class="stock">AH-0001</bdi></div></td>
+        <td class="num">٩</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ٦:٤٩ م</td>
+      </tr><tr>
+        <td class="num">٢</td>
+        <td><a href="../../index.html">Toyota Yaris</a>
+          <div class="muted small">stock <bdi class="stock">AH-0002</bdi></div></td>
+        <td class="num">٧</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١:١٤ م</td>
+      </tr><tr>
+        <td class="num">٣</td>
+        <td><a href="../../index.html">Hyundai Elantra</a>
+          <div class="muted small">stock <bdi class="stock">AH-0003</bdi></div></td>
+        <td class="num">٦</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ٣:٢٨ م</td>
+      </tr><tr>
+        <td class="num">٤</td>
+        <td><a href="../../index.html">Hyundai Tucson</a>
+          <div class="muted small">stock <bdi class="stock">AH-0004</bdi></div></td>
+        <td class="num">٥</td>
+        <td class="muted small">الثلاثاء، ٢٩ ديسمبر ٢٠٢٦، ٣:٢٨ م</td>
+      </tr><tr>
+        <td class="num">٥</td>
+        <td><a href="../../index.html">Kia Cerato</a>
+          <div class="muted small">stock <bdi class="stock">AH-0006</bdi></div></td>
+        <td class="num">٤</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ٢:٢١ م</td>
+      </tr><tr>
+        <td class="num">٦</td>
+        <td><a href="../../index.html">Kia Sportage</a>
+          <div class="muted small">stock <bdi class="stock">AH-0005</bdi></div></td>
+        <td class="num">٤</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٠٧ م</td>
+      </tr><tr>
+        <td class="num">٧</td>
+        <td><a href="../../cars/8/index.html">Nissan X-Trail</a>
+          <div class="muted small">stock <bdi class="stock">AH-0008</bdi></div></td>
+        <td class="num">٣</td>
+        <td class="muted small">الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١١:٠٠ ص</td>
+      </tr><tr>
+        <td class="num">٨</td>
+        <td><a href="../../index.html">Nissan Sunny</a>
+          <div class="muted small">stock <bdi class="stock">AH-0007</bdi></div></td>
+        <td class="num">٣</td>
+        <td class="muted small">الاثنين، ٢٨ ديسمبر ٢٠٢٦، ١٢:٠٧ م</td>
+      </tr><tr>
+        <td class="num">٩</td>
+        <td><a href="../../index.html">MG 5</a>
+          <div class="muted small">stock <bdi class="stock">AH-0009</bdi></div></td>
+        <td class="num">٢</td>
+        <td class="muted small">الثلاثاء، ٢٩ ديسمبر ٢٠٢٦، ١١:٠٠ ص</td>
+      </tr><tr>
+        <td class="num">١٠</td>
+        <td><a href="../../index.html">MG ZS</a>
+          <div class="muted small">stock <bdi class="stock">AH-0010</bdi></div></td>
+        <td class="num">٢</td>
+        <td class="muted small">الاثنين، ٢٨ ديسمبر ٢٠٢٦، ١١:٠٠ ص</td>
+      </tr></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>أكثر الموديلات مشاهدة</h2></div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>#</th><th>الموديل</th><th class="num">مشاهدات</th></tr></thead>
+          <tbody><tr>
+        <td class="num">١</td>
+        <td>Toyota Corolla</td>
+        <td class="num">٩</td>
+      </tr><tr>
+        <td class="num">٢</td>
+        <td>Toyota Yaris</td>
+        <td class="num">٧</td>
+      </tr><tr>
+        <td class="num">٣</td>
+        <td>Hyundai Elantra</td>
+        <td class="num">٦</td>
+      </tr><tr>
+        <td class="num">٤</td>
+        <td>Hyundai Tucson</td>
+        <td class="num">٥</td>
+      </tr><tr>
+        <td class="num">٥</td>
+        <td>Kia Cerato</td>
+        <td class="num">٤</td>
+      </tr><tr>
+        <td class="num">٦</td>
+        <td>Kia Sportage</td>
+        <td class="num">٤</td>
+      </tr><tr>
+        <td class="num">٧</td>
+        <td>Nissan Sunny</td>
+        <td class="num">٣</td>
+      </tr><tr>
+        <td class="num">٨</td>
+        <td>Nissan X-Trail</td>
+        <td class="num">٣</td>
+      </tr><tr>
+        <td class="num">٩</td>
+        <td>MG 5</td>
+        <td class="num">٢</td>
+      </tr><tr>
+        <td class="num">١٠</td>
+        <td>MG ZS</td>
+        <td class="num">٢</td>
+      </tr></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <p class="muted small">تُسجَّل المشاهدات على الخادم عند فتح العميل لصفحة السيارة، ولا تُحسب معاينات الموظفين.</p>
+    <p class="page-refreshed muted small"><span class="status-where">كل الفروع · مدير النظام</span> &middot; <span>البيانات محدّثة لغاية</span> <strong>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٣٠ م</strong></p>
+  </main>
+</div>
+<div class="install-prompt" data-install-prompt hidden>
+  <div class="install-prompt-copy">
+    <strong>ثبّت أوتو هب</strong>
+    <span class="muted">خلي المعرض على شاشتك الرئيسية، بضغطة واحدة.</span>
+  </div>
+  <div class="install-prompt-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-install-accept>تثبيت</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-install-dismiss>مش دلوقتي</button>
+  </div>
+</div>
+<script src="../../app.js" defer></script>
+<script src="../../demo.js"></script></body>
+</html>

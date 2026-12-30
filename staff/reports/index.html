@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>التقارير · لوحة الموظفين · أوتو هب</title>
+<meta name="description" content="المبيعات والمخزون والموظفون والصيانة لكل الفروع">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أوتو هب">
+<meta property="og:title" content="التقارير · أوتو هب">
+<meta property="og:description" content="المبيعات والمخزون والموظفون والصيانة لكل الفروع">
+<meta property="og:url" content="http://127.0.0.1:3311/staff/reports">
+<meta property="og:image" content="http://127.0.0.1:3311/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="١٢٠٠">
+<meta property="og:image:height" content="٦٣٠">
+<meta property="og:image:alt" content="أوتو هب - معرض سيارات">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="التقارير · أوتو هب">
+<meta name="twitter:description" content="المبيعات والمخزون والموظفون والصيانة لكل الفروع">
+<meta name="twitter:image" content="http://127.0.0.1:3311/og-image.png">
+<link rel="canonical" href="./index.html">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="apple-touch-icon" href="../../icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أوتو هب">
+</head>
+<body class="app">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<div class="cold-start" role="status"><span>السيرفر كان لسه صاحي، فالصفحة دي يمكن خدت لحظة. اللي بعدها سريع على طول.</span></div>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo logo-light" href="../../index.html">
+      <span class="logo-mark">AH</span>
+      <span class="logo-text"><span class="logo-name">أوتو<span>هب</span></span><small>لوحة الموظفين</small></span>
+    </a>
+    <form class="side-search" method="get" action="../../index.html" role="search">
+      <input class="input input-sm" type="search" name="q" value="" placeholder="لوحة أو موديل أو تليفون" aria-label="ابحث في السيارات والعملاء والقطع">
+      <button class="btn btn-sm" type="submit">بحث</button>
+    </form>
+    <button class="side-toggle" type="button" data-side-toggle aria-expanded="false" aria-controls="side-nav">القائمة</button>
+    <div class="side-nav" id="side-nav">
+      <p class="side-title">مساحة العمل</p>
+      <a class="side-link" href="../index.html">
+      <span class="side-dot"></span>لوحة التحكم</a><a class="side-link" href="../activity/index.html">
+      <span class="side-dot"></span>النشاط</a><a class="side-link" href="../stock-ageing/index.html">
+      <span class="side-dot"></span>أعمار المخزون</a><a class="side-link" href="../data-health/index.html">
+      <span class="side-dot"></span>صحة البيانات</a><a class="side-link" href="../roles/index.html">
+      <span class="side-dot"></span>الأدوار</a><a class="side-link" href="../guide/index.html">
+      <span class="side-dot"></span>دلائل الاستخدام</a><a class="side-link" href="../../password/index.html">
+      <span class="side-dot"></span>كلمة السر</a><a class="side-link" href="../cars/index.html">
+      <span class="side-dot"></span>السيارات</a><a class="side-link" href="../cars/deleted/index.html">
+      <span class="side-dot"></span>السيارات المحذوفة</a><a class="side-link" href="../test-drives/index.html">
+      <span class="side-dot"></span>تجارب القيادة</a><a class="side-link" href="../sales/index.html">
+      <span class="side-dot"></span>المبيعات</a><a class="side-link" href="../maintenance/index.html">
+      <span class="side-dot"></span>الصيانة</a><a class="side-link" href="../reminders/index.html">
+      <span class="side-dot"></span>تذكيرات الصيانة</a><a class="side-link" href="../inventory/index.html">
+      <span class="side-dot"></span>المخزون</a><a class="side-link" href="../suppliers/index.html">
+      <span class="side-dot"></span>الموردون</a><a class="side-link" href="../purchase-orders/index.html">
+      <span class="side-dot"></span>أوامر الشراء</a><a class="side-link" href="../compliance/index.html">
+      <span class="side-dot"></span>التأمين</a><a class="side-link" href="../cancellations/index.html">
+      <span class="side-dot"></span>الإلغاءات</a><a class="side-link" href="../customers/index.html">
+      <span class="side-dot"></span>العملاء</a><a class="side-link" href="../calendar/index.html">
+      <span class="side-dot"></span>المواعيد</a><a class="side-link" href="../wall/index.html">
+      <span class="side-dot"></span>شاشة العرض</a><a class="side-link" href="../templates/index.html">
+      <span class="side-dot"></span>قوالب الرسائل</a><a class="side-link active" href="./index.html">
+      <span class="side-dot"></span>التقارير</a><a class="side-link" href="../analytics/index.html">
+      <span class="side-dot"></span>التحليلات</a><a class="side-link" href="../requests/index.html">
+      <span class="side-dot"></span>طلبات العملاء</a><a class="side-link" href="../chat/index.html">
+      <span class="side-dot"></span>صندوق المحادثات</a><a class="side-link" href="../payments/index.html">
+      <span class="side-dot"></span>تحويلات العربون</a><a class="side-link" href="../messages/index.html">
+      <span class="side-dot"></span>صندوق الرسائل</a><a class="side-link" href="../owner/index.html">
+      <span class="side-dot"></span>لوحة المالك</a><a class="side-link" href="../integrations/index.html">
+      <span class="side-dot"></span>الربط بالخدمات</a><a class="side-link" href="../../sessions/index.html">
+      <span class="side-dot"></span>الأجهزة المسجلة</a>
+      <p class="side-title">الإدارة</p><a class="side-link" href="../../admin/users/index.html">
+      <span class="side-dot"></span>المستخدمون</a><a class="side-link" href="../../admin/branches/index.html">
+      <span class="side-dot"></span>الفروع</a><a class="side-link" href="../../admin/activity/index.html">
+      <span class="side-dot"></span>سجل النشاط</a><a class="side-link" href="../../admin/exports/index.html">
+      <span class="side-dot"></span>التصدير</a><a class="side-link" href="../../admin/backups/index.html">
+      <span class="side-dot"></span>النسخ الاحتياطية</a><a class="side-link" href="../../admin/demo/index.html">
+      <span class="side-dot"></span>بيانات العرض</a><a class="side-link" href="../../admin/settings/index.html">
+      <span class="side-dot"></span>الإعدادات</a><a class="side-link" href="../../admin/security/index.html">
+      <span class="side-dot"></span>الأمان</a><a class="side-link" href="../../admin/status/index.html">
+      <span class="side-dot"></span>الحالة</a>
+      <p class="side-title">لتقرير الواجب</p><a class="side-link" href="../schema/index.html">
+      <span class="side-dot"></span>تصميم قاعدة البيانات</a><a class="side-link" href="../api/index.html">
+      <span class="side-dot"></span>واجهة للمبرمجين</a><a class="side-link" href="../changelog/index.html">
+      <span class="side-dot"></span>سجل التغييرات</a><a class="side-link" href="../handover/index.html">
+      <span class="side-dot"></span>ملف التسليم</a>
+    </div>
+    <a class="side-user" href="../profile/index.html" title="ملفي">
+      <span class="avatar avatar-dark">م.إ</span>
+      <div>
+        <p class="side-user-name">Mohamed Ibrahem</p>
+        <p class="side-user-role">مدير النظام</p>
+      </div>
+    </a>
+    <form method="post" action="../../index.html" class="side-logout"><input type="hidden" name="_csrf" value="e5591e6844653e6f7f42e8c23d5d262e97aa"><button class="btn btn-link btn-link-light" type="submit">تسجيل الخروج</button></form>
+    <div class="prefs">
+    <a class="pref-btn" href="../../index.html" title="تغيير اللغة">إنجليزي</a>
+    <a class="pref-btn" href="../../index.html" title="تغيير الوضع">ليلي</a>
+  </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <header class="main-head">
+      <div>
+        <h1>التقارير</h1>
+        <p class="muted">المبيعات والمخزون والموظفون والصيانة لكل الفروع</p>
+      </div>
+      <div class="main-actions"><form class="branch-pick staff-branch-pick" method="get" action="../../index.html">
+      <input type="hidden" name="next" value="/staff/reports">
+      <select name="branch" aria-label="الفرع اللي هتشتغل فيه" data-branch-pick><option value="" selected>كل الفروع</option><option value="5">أوتو هب ٦ أكتوبر</option><option value="1">أوتو هب الإسكندرية</option><option value="2">أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <noscript><button class="pref-btn" type="submit">اعرض</button></noscript>
+    </form><button class="btn btn-ghost" type="button" data-refresh>تحديث</button><button class="btn btn-ghost" type="button" data-print>اطبع الصفحة دي</button></div>
+    </header>
+    
+    
+    
+  <nav class="jump-nav" id="jump-nav" aria-label="انتقل إلى تقرير">
+    <a class="jump-link" href="#today-takings">النهاردة</a><a class="jump-link" href="#sales-by-month">المبيعات شهريًا</a><a class="jump-link" href="#forecast-next-month">الشهر اللي جاي</a><a class="jump-link" href="#compare-branches">فرعان</a><a class="jump-link" href="#this-year">هذا العام</a><a class="jump-link" href="#averages">المتوسطات</a><a class="jump-link" href="#employees">الموظفين</a>
+  </nav>
+  
+  <section class="card">
+    <div class="card-head"><h2>البيانات دي مش إيه</h2></div>
+    <ul class="doc-terms muted">
+      <li>كل عربية وعميل وسعر وبيعة هنا متولّدين للديمو. مفيش حاجة في الصفحة دي بتوصف شخص حقيقي أو عربية حقيقية.</li>
+      <li>المدفوعات بتتسجل، مش بتتحصّل: مفيش ربط بكارت أو بنك، فالبيعة هنا مش بتحرّك فلوس.</li>
+      <li>أسعار قطع الغيار وأسعار الساعات وشروط الضمان قيم تجريبية، مش بتاعة المصنّع.</li>
+      <li>مفيش حاجة بتتستورد من برّه التطبيق، فالرقم كامل بقدر اللي الموظفين كتبوه.</li>
+    </ul>
+  </section>
+  
+  <section class="card">
+    <div class="card-head"><h2>كل تقرير كملف</h2></div>
+    <p class="muted small">كل تقرير بينزل Excel أو CSV أو صفحة طباعة تحفظها PDF.</p>
+    <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>التقرير</th><th>Excel</th><th>CSV</th><th>طباعة / PDF</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-label="التقرير">المبيعات</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/sales.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/sales.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">رقم المخزون</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/inventory.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/inventory.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">تجارب القيادة</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/testdrives.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/testdrives.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">الربح</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/profit.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/profit.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">معدل الدوران</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/turnover.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/turnover.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">عربيات بطيئة الحركة</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/deadstock.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/deadstock.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">طلبات الشراء</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/requests.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/requests.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">عربيات من غير صورة</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/nophoto.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/nophoto.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">عربيات من غير سعر</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/noprice.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/noprice.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">عملاء من غير تليفون</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/nophone.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/nophone.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">نشاط الموظفين يوم بيوم</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/staffactivity.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/staffactivity.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr><tr>
+          <td data-label="التقرير">محاولات الدخول الفاشلة</td>
+          <td data-label="Excel"><a class="btn btn-ghost btn-sm" href="../export/failedlogins.xlsx">Excel</a></td>
+          <td data-label="CSV"><a class="btn btn-ghost btn-sm" href="../export/failedlogins.csv">CSV</a></td>
+          <td data-label="طباعة"><a class="btn btn-ghost btn-sm" href="../../index.html">طباعة</a></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section class="card" id="today-takings">
+    <div class="card-head">
+      <h2>إجمالي اليوم</h2>
+      <span class="muted small">٣٠ ديسمبر ٢٠٢٦</span>
+    </div>
+    <div class="stat-row">
+      <div class="stat"><span class="stat-label">المحصّل اليوم</span><strong>ج.م ٥,١٤٠,٠٠٠</strong></div>
+      <div class="stat"><span class="stat-label">عربيات اتباعت النهارده</span><strong>٢</strong></div>
+    </div>
+    <div class="grid-2">
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>اتدفع إزاي</th><th class="num">المبيعات</th><th class="num">المحصّل</th></tr></thead>
+          <tbody><tr><td>بطاقة</td><td class="num">١</td><td class="num">ج.م ٤,٤٥٠,٠٠٠</td></tr><tr><td>نقدًا</td><td class="num">١</td><td class="num">ج.م ٦٩٠,٠٠٠</td></tr></tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>الفرع</th><th class="num">المبيعات</th><th class="num">المحصّل</th></tr></thead>
+          <tbody><tr><td>أوتو هب القاهرة</td><td class="num">١</td><td class="num">ج.م ٤,٤٥٠,٠٠٠</td></tr><tr><td>أوتو هب الجيزة</td><td class="num">١</td><td class="num">ج.م ٦٩٠,٠٠٠</td></tr><tr><td>أوتو هب الإسكندرية</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr><tr><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr><tr><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="stat-row">
+    <div class="stat"><span class="stat-label">سيارات مباعة</span><strong>١٣</strong></div>
+    <div class="stat"><span class="stat-label">إيرادات المبيعات</span><strong>ج.م ٣١,٣٥٠,٠٠٠</strong></div>
+    <div class="stat"><span class="stat-label">قيمة المخزون</span><strong>ج.م ١٥,١٧٦,٤٨٥,٠٠٠</strong><span class="muted small">٣,٠٤٦ عربية في الدفاتر</span></div>
+    <div class="stat"><span class="stat-label">تكلفة الصيانة</span><strong>ج.م ٤٢,٩٠٠</strong><span class="muted small">١١ عمل مكتمل</span></div>
+  </div>
+
+  <div class="grid-2">
+    <section class="card" id="sales-by-month"><div class="card-head"><h2>المبيعات شهريًا</h2></div><div class="chart chart-wide"><svg viewBox="0 0 520 206" preserveAspectRatio="xMidYMid meet" role="img" aria-label="رسم بياني بالأعمدة">
+    <line class="chart-axis" x1="6" y1="154" x2="514" y2="154"></line>
+    <g>
+        <rect x="6.0" y="154.0" width="76.3" height="0.0" rx="5" fill="var(--accent)" opacity="0.50"></rect>
+        <text class="chart-value" x="44.2" y="147.0" text-anchor="middle">٠</text>
+        <text class="chart-label" x="44.2" y="180" text-anchor="middle">يوليو ٢٠٢٦</text>
+      </g><g>
+        <rect x="92.3" y="154.0" width="76.3" height="0.0" rx="5" fill="var(--accent)" opacity="0.50"></rect>
+        <text class="chart-value" x="130.5" y="147.0" text-anchor="middle">٠</text>
+        <text class="chart-label" x="130.5" y="180" text-anchor="middle">أغسطس ٢٠٢٦</text>
+      </g><g>
+        <rect x="178.7" y="138.8" width="76.3" height="15.2" rx="5" fill="var(--accent)" opacity="0.56"></rect>
+        <text class="chart-value" x="216.8" y="131.8" text-anchor="middle">٢,٤٢٠,٠٠٠</text>
+        <text class="chart-label" x="216.8" y="180" text-anchor="middle">سبتمبر ٢٠٢٦</text>
+      </g><g>
+        <rect x="265.0" y="136.9" width="76.3" height="17.1" rx="5" fill="var(--accent)" opacity="0.57"></rect>
+        <text class="chart-value" x="303.2" y="129.9" text-anchor="middle">٢,٧٣٠,٠٠٠</text>
+        <text class="chart-label" x="303.2" y="180" text-anchor="middle">أكتوبر ٢٠٢٦</text>
+      </g><g>
+        <rect x="351.3" y="109.8" width="76.3" height="44.2" rx="5" fill="var(--accent)" opacity="0.68"></rect>
+        <text class="chart-value" x="389.5" y="102.8" text-anchor="middle">٧,٠٥٠,٠٠٠</text>
+        <text class="chart-label" x="389.5" y="180" text-anchor="middle">نوفمبر ٢٠٢٦</text>
+      </g><g>
+        <rect x="437.7" y="34.0" width="76.3" height="120.0" rx="5" fill="var(--accent)" opacity="1.00"></rect>
+        <text class="chart-value" x="475.8" y="27.0" text-anchor="middle">١٩,١٥٠,٠٠٠</text>
+        <text class="chart-label" x="475.8" y="180" text-anchor="middle">ديسمبر ٢٠٢٦</text>
+      </g>
+  </svg></div><div class="chart-narrow"><ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">يوليو ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أغسطس ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">سبتمبر ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:13%"></span></span>
+        <span class="hbar-value">٢,٤٢٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أكتوبر ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:14%"></span></span>
+        <span class="hbar-value">٢,٧٣٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">نوفمبر ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:37%"></span></span>
+        <span class="hbar-value">٧,٠٥٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">ديسمبر ٢٠٢٦</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">١٩,١٥٠,٠٠٠</span>
+      </li></ul></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الشهر</th><th class="num">المبيعات</th><th class="num">الإيراد</th></tr></thead>
+        <tbody><tr><td>ديسمبر ٢٠٢٦</td><td class="num">٧</td><td class="num">ج.م ١٩,١٥٠,٠٠٠</td></tr><tr><td>نوفمبر ٢٠٢٦</td><td class="num">٢</td><td class="num">ج.م ٧,٠٥٠,٠٠٠</td></tr><tr><td>أكتوبر ٢٠٢٦</td><td class="num">٢</td><td class="num">ج.م ٢,٧٣٠,٠٠٠</td></tr><tr><td>سبتمبر ٢٠٢٦</td><td class="num">٢</td><td class="num">ج.م ٢,٤٢٠,٠٠٠</td></tr><tr><td>أغسطس ٢٠٢٦</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr><tr><td>يوليو ٢٠٢٦</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr></tbody>
+      </table>
+    </div><p class="muted small">كل شهر بيعدّ البيعات اللي تاريخها جواه، بحساب شهور القاهرة.</p></section>
+    <section class="card"><div class="card-head"><h2>المبيعات حسب الفرع</h2></div><ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">١٩,٤٠٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الإسكندرية</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:39%"></span></span>
+        <span class="hbar-value">٧,٦٢٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب الجيزة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:22%"></span></span>
+        <span class="hbar-value">٤,٣٣٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب القاهرة الجديدة</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">أوتو هب ٦ أكتوبر</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:0%"></span></span>
+        <span class="hbar-value">٠</span>
+      </li></ul>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الفرع</th><th class="num">المبيعات</th><th class="num">الإيراد</th><th class="num">النسبة</th></tr></thead>
+        <tbody><tr><td>أوتو هب القاهرة</td><td class="num">٥</td><td class="num">ج.م ١٩,٤٠٠,٠٠٠</td><td class="num">٦٢%</td></tr><tr><td>أوتو هب الإسكندرية</td><td class="num">٤</td><td class="num">ج.م ٧,٦٢٠,٠٠٠</td><td class="num">٢٤%</td></tr><tr><td>أوتو هب الجيزة</td><td class="num">٤</td><td class="num">ج.م ٤,٣٣٠,٠٠٠</td><td class="num">١٤%</td></tr><tr><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">ج.م ٠</td><td class="num">٠%</td></tr><tr><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">ج.م ٠</td><td class="num">٠%</td></tr></tbody>
+      </table>
+    </div></section>
+  </div>
+  <section class="card" id="forecast-next-month">
+    <div class="card-head"><h2>الشهر اللي جاي</h2></div>
+    <p class="muted">لا يوجد توقع: ٤ شهرًا من المبيعات المسجلة، والتوقع يحتاج ١٢. والتطبيق لا يخمّن رقمًا من تاريخ أقصر من سنة.</p>
+  </section>
+  <section class="card" id="compare-branches">
+    <div class="card-head"><h2>فرعان في رسم واحد</h2></div>
+    <form class="toolbar" method="get" action="./index.html">
+      <label class="muted small" for="compare-a">الفرع الأول</label>
+      <select class="input" id="compare-a" name="a"><option value="5">أوتو هب ٦ أكتوبر</option><option value="1">أوتو هب الإسكندرية</option><option value="2" selected>أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <label class="muted small" for="compare-b">الفرع الثاني</label>
+      <select class="input" id="compare-b" name="b"><option value="5">أوتو هب ٦ أكتوبر</option><option value="1" selected>أوتو هب الإسكندرية</option><option value="2">أوتو هب القاهرة</option><option value="3">أوتو هب الجيزة</option><option value="4">أوتو هب القاهرة الجديدة</option></select>
+      <button class="btn btn-ghost" type="submit">قارن</button>
+    </form>
+    <ul class="chart-key"><li><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة</li><li><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية</li></ul><div class="chart chart-wide"><svg viewBox="0 0 520 206" preserveAspectRatio="xMidYMid meet" role="img" aria-label="رسم أعمدة بمجموعتين">
+    <line class="chart-axis" x1="6" y1="154" x2="514" y2="154"></line>
+    <g><rect x="6.0" y="154.0" width="35.3" height="0.0" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="23.7" y="147.0" text-anchor="middle">٠</text><rect x="45.3" y="154.0" width="35.3" height="0.0" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="63.0" y="147.0" text-anchor="middle">٠</text>
+        <text class="chart-label" x="43.3" y="180" text-anchor="middle">يوليو ٢٠٢٦</text>
+      </g><g><rect x="92.7" y="154.0" width="35.3" height="0.0" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="110.3" y="147.0" text-anchor="middle">٠</text><rect x="132.0" y="154.0" width="35.3" height="0.0" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="149.7" y="147.0" text-anchor="middle">٠</text>
+        <text class="chart-label" x="130.0" y="180" text-anchor="middle">أغسطس ٢٠٢٦</text>
+      </g><g><rect x="179.3" y="154.0" width="35.3" height="0.0" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="197.0" y="147.0" text-anchor="middle">٠</text><rect x="218.7" y="133.6" width="35.3" height="20.4" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="236.3" y="126.6" text-anchor="middle">٢,٤٢٠,٠٠٠</text>
+        <text class="chart-label" x="216.7" y="180" text-anchor="middle">سبتمبر ٢٠٢٦</text>
+      </g><g><rect x="266.0" y="137.6" width="35.3" height="16.4" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="283.7" y="130.6" text-anchor="middle">١,٩٥٠,٠٠٠</text><rect x="305.3" y="154.0" width="35.3" height="0.0" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="323.0" y="147.0" text-anchor="middle">٠</text>
+        <text class="chart-label" x="303.3" y="180" text-anchor="middle">أكتوبر ٢٠٢٦</text>
+      </g><g><rect x="352.7" y="127.1" width="35.3" height="26.9" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="370.3" y="120.1" text-anchor="middle">٣,٢٠٠,٠٠٠</text><rect x="392.0" y="121.6" width="35.3" height="32.4" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="409.7" y="114.6" text-anchor="middle">٣,٨٥٠,٠٠٠</text>
+        <text class="chart-label" x="390.0" y="180" text-anchor="middle">نوفمبر ٢٠٢٦</text>
+      </g><g><rect x="439.3" y="34.0" width="35.3" height="120.0" rx="4" fill="#1f5eff"></rect>
+            <text class="chart-value" x="457.0" y="27.0" text-anchor="middle">١٤,٢٥٠,٠٠٠</text><rect x="478.7" y="142.6" width="35.3" height="11.4" rx="4" fill="#6b3fc4"></rect>
+            <text class="chart-value" x="496.3" y="135.6" text-anchor="middle">١,٣٥٠,٠٠٠</text>
+        <text class="chart-label" x="476.7" y="180" text-anchor="middle">ديسمبر ٢٠٢٦</text>
+      </g>
+  </svg></div><div class="chart-narrow"><ul class="chart-list"><li class="chart-list-row"><p class="chart-list-month">يوليو ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>٠</strong></p></li><li class="chart-list-row"><p class="chart-list-month">أغسطس ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>٠</strong></p></li><li class="chart-list-row"><p class="chart-list-month">سبتمبر ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>٢,٤٢٠,٠٠٠</strong></p></li><li class="chart-list-row"><p class="chart-list-month">أكتوبر ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>١,٩٥٠,٠٠٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>٠</strong></p></li><li class="chart-list-row"><p class="chart-list-month">نوفمبر ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>٣,٢٠٠,٠٠٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>٣,٨٥٠,٠٠٠</strong></p></li><li class="chart-list-row"><p class="chart-list-month">ديسمبر ٢٠٢٦</p><p class="chart-list-line"><span class="chart-key-dot" style="background:#1f5eff"></span>أوتو هب القاهرة <strong>١٤,٢٥٠,٠٠٠</strong></p><p class="chart-list-line"><span class="chart-key-dot" style="background:#6b3fc4"></span>أوتو هب الإسكندرية <strong>١,٣٥٠,٠٠٠</strong></p></li></ul></div>
+    
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الشهر</th><th class="num">أوتو هب القاهرة</th><th class="num">أوتو هب الإسكندرية</th><th class="num">الفرق</th></tr></thead>
+        <tbody><tr><td>ديسمبر ٢٠٢٦</td><td class="num">ج.م ١٤,٢٥٠,٠٠٠</td><td class="num">ج.م ١,٣٥٠,٠٠٠</td><td class="num">ج.م ١٢,٩٠٠,٠٠٠</td></tr><tr><td>نوفمبر ٢٠٢٦</td><td class="num">ج.م ٣,٢٠٠,٠٠٠</td><td class="num">ج.م ٣,٨٥٠,٠٠٠</td><td class="num">(٦٥٠,٠٠٠ ج.م)</td></tr><tr><td>أكتوبر ٢٠٢٦</td><td class="num">ج.م ١,٩٥٠,٠٠٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ١,٩٥٠,٠٠٠</td></tr><tr><td>سبتمبر ٢٠٢٦</td><td class="num">ج.م ٠</td><td class="num">ج.م ٢,٤٢٠,٠٠٠</td><td class="num">(٢,٤٢٠,٠٠٠ ج.م)</td></tr><tr><td>أغسطس ٢٠٢٦</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td></tr><tr><td>يوليو ٢٠٢٦</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td></tr></tbody>
+      </table>
+    </div>
+    <p class="muted small">كل زوج أعمدة يحسب المبيعات المسجلة داخل ذلك الشهر الميلادي، عمود لكل فرع، والجدول يعيد نفس الأرقام حتى يمكن التحقق من الرسم. الشهر الذي لا بيع فيه يظهر بصفر. المبيعات المسجلة في بيانات العرض تبدأ من أغسطس ٢٠٢٦، فالشهور قبله فارغة في قاعدة البيانات وليست ناقصة من الرسم.</p>
+  </section>
+  <section class="card">
+      <div class="card-head"><h2>نسبة تحويل العملاء</h2></div>
+      <div class="stat-row">
+        <div class="stat"><span class="stat-label">تجارب القيادة</span><strong>١١</strong><span class="muted small">٤ مكتمل</span></div>
+        <div class="stat"><span class="stat-label">عدم الحضور</span><strong>١</strong><span class="muted small">محضروش</span></div>
+        <div class="stat"><span class="stat-label">المبيعات</span><strong>١٣</strong></div>
+        <div class="stat"><span class="stat-label">نسبة التحويل</span><strong>٧٥%</strong><span class="muted small">٣ من ٤ انتهت ببيع</span></div>
+      </div>
+      <p class="muted small">أفضل عميل: <strong>حسن علي</strong> ٣ عمليات شراء، بإجمالي ج.م ٩,٣٤٠,٠٠٠.</p>
+  </section>
+  <section class="card"><div class="card-head"><h2>الشهر ده مقابل الشهر اللي فات</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th></th><th class="num">الشهر ده</th><th class="num">الشهر اللي فات</th><th class="num">التغيير</th></tr></thead>
+        <tbody><tr><td>المبيعات</td><td class="num">٧</td><td class="num">٢</td><td class="num">+٢٥٠%</td></tr><tr><td>الإيراد</td><td class="num">ج.م ١٩,١٥٠,٠٠٠</td><td class="num">ج.م ٧,٠٥٠,٠٠٠</td><td class="num">+١٧٢%</td></tr></tbody>
+      </table>
+    </div><p class="muted small">التغيير هو الفرق بين العمودين كنسبة من الشهر اللي فات.</p></section>
+
+  <section class="card"><div class="card-head"><h2>الشهر ده مقابل نفس الشهر السنة اللي فاتت</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th></th><th class="num">الشهر ده</th><th class="num">نفس الشهر السنة اللي فاتت</th><th class="num">التغيير</th></tr></thead>
+        <tbody><tr><td>المبيعات</td><td class="num">٧</td><td class="num">مفيش حاجة متسجلة</td><td class="num">-</td></tr><tr><td>الإيراد</td><td class="num">ج.م ١٩,١٥٠,٠٠٠</td><td class="num">مفيش حاجة متسجلة</td><td class="num">-</td></tr></tbody>
+      </table>
+    </div><p class="muted small">نفس شهر القاهرة قبل سنة، فالمقارنة زي زي.</p></section>
+
+  <section class="card" id="this-year"><div class="card-head"><h2>السنة دي لحد دلوقتي</h2></div><p class="muted">من أول يناير لحد النهارده، بحساب شهور القاهرة.</p>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th></th><th class="num">٢٠٢٦</th></tr></thead>
+        <tbody><tr><td>المبيعات</td><td class="num">١٣</td></tr><tr><td>الإيراد</td><td class="num">ج.م ٣١,٣٥٠,٠٠٠</td></tr></tbody>
+      </table>
+    </div><p class="muted small">كل بيعة سارية تاريخها السنة دي، مجموع. البيعة الملغية مش محسوبة.</p></section>
+
+  <section class="card" id="averages"><div class="card-head"><h2>المتوسطات</h2></div><p class="muted">العربيات اللي في المعرض النهارده، وكل بيعة مسجلة، وتجارب القيادة المكتملة لكل عربية اتباعت.</p><div class="table-wrap"><table class="data">
+      <thead><tr><th>إيه</th><th class="num">الرقم</th></tr></thead>
+      <tbody>
+        <tr><td>متوسط الأيام في المخزون</td><td class="num">١٠٤</td></tr>
+        <tr><td>متوسط سعر البيع</td><td class="num">ج.م ٢,٤١١,٥٣٨</td></tr>
+        <tr><td>تجارب القيادة لكل بيعة</td><td class="num">٠.٣</td></tr>
+        <tr><td>متوسط الخصم الممنوح</td><td class="num">-</td></tr>
+        <tr><td>متوسط الوقت من الاستفسار للبيعة</td><td class="num">١٩</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="muted small notes">
+      <li>متوسط الأيام في المخزون: عدد الأيام من وصول كل عربية لحد النهارده، متوسط على العربيات المعروضة حاليًا.</li>
+      <li>متوسط سعر البيع: متوسط كل بيعة سارية من أول ما النظام اشتغل.</li>
+      <li>تجارب القيادة لكل بيعة: تجارب القيادة المكتملة مقسومة على البيعات السارية.</li>
+      <li>متوسط الخصم الممنوح: المبلغ اللي اتخصم من سعر الطلب في طلبات الخصم الموافق عليها، ونسبته من سعر الطلب.</li>
+      <li>متوسط الوقت من الاستفسار للبيعة: عدد الأيام من أول حاجة مسجلة عن العميل، ملاحظة في سجله أو تجربة قيادة حجزها، ليوم ما اشترى.</li>
+    </ul>
+  </section>
+  <section class="card"><div class="card-head"><h2>الفروع شهرًا بشهر</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الفرع</th><th class="num">يوليو ٢٦</th><th class="num">أغسطس ٢٦</th><th class="num">سبتمبر ٢٦</th><th class="num">أكتوبر ٢٦</th><th class="num">نوفمبر ٢٦</th><th class="num">ديسمبر ٢٦</th><th class="num">الإجمالي</th></tr></thead>
+        <tbody><tr><td>أوتو هب الإسكندرية</td><td class="num">٠</td><td class="num">٠</td><td class="num">٢</td><td class="num">٠</td><td class="num">١</td><td class="num">١</td><td class="num"><strong>٤</strong></td></tr><tr><td>أوتو هب القاهرة</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">١</td><td class="num">١</td><td class="num">٣</td><td class="num"><strong>٥</strong></td></tr><tr><td>أوتو هب الجيزة</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">١</td><td class="num">٠</td><td class="num">٣</td><td class="num"><strong>٤</strong></td></tr><tr><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num"><strong>٠</strong></td></tr><tr><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td><td class="num"><strong>٠</strong></td></tr></tbody>
+      </table>
+    </div></section>
+  <section class="card"><div class="card-head"><h2>التحصيل لكل فرع، شهر بشهر</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الفرع</th><th class="num">يوليو ٢٦</th><th class="num">أغسطس ٢٦</th><th class="num">سبتمبر ٢٦</th><th class="num">أكتوبر ٢٦</th><th class="num">نوفمبر ٢٦</th><th class="num">ديسمبر ٢٦</th><th class="num">الإجمالي</th></tr></thead>
+        <tbody><tr><td>أوتو هب الإسكندرية</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٢,٤٢٠,٠٠٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٣,٨٥٠,٠٠٠</td><td class="num">ج.م ١,٣٥٠,٠٠٠</td><td class="num"><strong>ج.م ٧,٦٢٠,٠٠٠</strong></td></tr><tr><td>أوتو هب القاهرة</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ١,٩٥٠,٠٠٠</td><td class="num">ج.م ٣,٢٠٠,٠٠٠</td><td class="num">ج.م ١٤,٢٥٠,٠٠٠</td><td class="num"><strong>ج.م ١٩,٤٠٠,٠٠٠</strong></td></tr><tr><td>أوتو هب الجيزة</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٧٨٠,٠٠٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٣,٥٥٠,٠٠٠</td><td class="num"><strong>ج.م ٤,٣٣٠,٠٠٠</strong></td></tr><tr><td>أوتو هب القاهرة الجديدة</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num"><strong>ج.م ٠</strong></td></tr><tr><td>أوتو هب ٦ أكتوبر</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num">ج.م ٠</td><td class="num"><strong>ج.م ٠</strong></td></tr></tbody>
+      </table>
+    </div></section>
+  <section class="card"><div class="card-head"><h2>المبيعات حسب الماركة</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الماركة</th><th class="num">المبيعات</th><th class="num">الإيراد</th></tr></thead>
+        <tbody><tr><td>تويوتا</td><td class="num">٣</td><td class="num">ج.م ١٠,٩٥٠,٠٠٠</td></tr><tr><td>بي إم دبليو</td><td class="num">٢</td><td class="num">ج.م ٧,٦٥٠,٠٠٠</td></tr><tr><td>مرسيدس-بنز</td><td class="num">١</td><td class="num">ج.م ٣,٨٥٠,٠٠٠</td></tr><tr><td>كيا</td><td class="num">٢</td><td class="num">ج.م ٣,٣٥٠,٠٠٠</td></tr><tr><td>سكودا</td><td class="num">١</td><td class="num">ج.م ١,٤٦٠,٠٠٠</td></tr><tr><td>إم جي</td><td class="num">١</td><td class="num">ج.م ١,٣٥٠,٠٠٠</td></tr><tr><td>هيونداي</td><td class="num">١</td><td class="num">ج.م ١,٢٧٠,٠٠٠</td></tr><tr><td>نيسان</td><td class="num">١</td><td class="num">ج.م ٧٨٠,٠٠٠</td></tr></tbody>
+      </table>
+    </div></section>
+  <section class="card"><div class="card-head"><h2>المبيعات حسب نوع العربية</h2></div><ul class="hbar"><li class="hbar-row">
+        <span class="hbar-label">إس يو في</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+        <span class="hbar-value">١٨,٩٥٠,٠٠٠</span>
+      </li><li class="hbar-row">
+        <span class="hbar-label">سيدان</span>
+        <span class="hbar-track"><span class="hbar-fill" style="width:65%"></span></span>
+        <span class="hbar-value">١٢,٤٠٠,٠٠٠</span>
+      </li></ul>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>نوع العربية</th><th class="num">المبيعات</th><th class="num">الإيراد</th><th class="num">النسبة</th></tr></thead>
+        <tbody><tr><td>إس يو في</td><td class="num">٦</td><td class="num">ج.م ١٨,٩٥٠,٠٠٠</td><td class="num">٦٠%</td></tr><tr><td>سيدان</td><td class="num">٧</td><td class="num">ج.م ١٢,٤٠٠,٠٠٠</td><td class="num">٤٠%</td></tr></tbody>
+      </table>
+    </div></section>
+  <section class="card" id="employees"><div class="card-head"><h2>أداء الموظفين</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الموظف</th><th class="num">الفرع</th><th class="num">المبيعات</th><th class="num">الإيراد</th></tr></thead>
+        <tbody><tr><td>سلمى يوسف</td><td>أوتو هب القاهرة</td><td class="num">٣</td><td class="num">ج.م ١١,٨٥٠,٠٠٠</td></tr><tr><td>كريم عادل</td><td>أوتو هب الإسكندرية</td><td class="num">٤</td><td class="num">ج.م ٧,٦٢٠,٠٠٠</td></tr><tr><td>عمر شريف</td><td>أوتو هب القاهرة</td><td class="num">٢</td><td class="num">ج.م ٧,٥٥٠,٠٠٠</td></tr><tr><td>يوسف هاني</td><td>أوتو هب الجيزة</td><td class="num">٤</td><td class="num">ج.م ٤,٣٣٠,٠٠٠</td></tr><tr><td>ندى فؤاد</td><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr><tr><td>هاني مصطفى</td><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr></tbody>
+      </table>
+    </div></section>
+  <div class="grid-2">
+    <section class="card"><div class="card-head"><h2>تكلفة الصيانة حسب الفرع</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الفرع</th><th class="num">أعمال مكتملة</th><th class="num">التكلفة</th></tr></thead>
+        <tbody><tr><td>أوتو هب الإسكندرية</td><td class="num">٥</td><td class="num">ج.م ٢٢,٩٠٠</td></tr><tr><td>أوتو هب القاهرة</td><td class="num">٤</td><td class="num">ج.م ١٧,٢٠٠</td></tr><tr><td>أوتو هب الجيزة</td><td class="num">٢</td><td class="num">ج.م ٢,٨٠٠</td></tr><tr><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr><tr><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">ج.م ٠</td></tr></tbody>
+      </table>
+    </div></section>
+    <section class="card"><div class="card-head"><h2>أكثر السيارات تكلفة في الصيانة</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>السيارة</th><th class="num">الأعمال</th><th class="num">التكلفة</th></tr></thead>
+        <tbody><tr><td>Toyota Corolla <span class="muted small"><bdi class="stock">AH-0001</bdi></span></td><td class="num">٢</td><td class="num">ج.م ١٤,٠٠٠</td></tr><tr><td>Toyota Fortuner <span class="muted small"><bdi class="stock">AH-0020</bdi></span></td><td class="num">١</td><td class="num">ج.م ٧,٢٠٠</td></tr><tr><td>Kia Sportage <span class="muted small"><bdi class="stock">AH-0005</bdi></span></td><td class="num">١</td><td class="num">ج.م ٥,٤٠٠</td></tr><tr><td>Mercedes-Benz C180 <span class="muted small"><bdi class="stock">AH-0014</bdi></span></td><td class="num">١</td><td class="num">ج.م ٣,٦٠٠</td></tr><tr><td>Mercedes-Benz GLC 300 <span class="muted small"><bdi class="stock">AH-3044</bdi></span></td><td class="num">١</td><td class="num">ج.م ٣,٢٠٠</td></tr></tbody>
+      </table>
+    </div></section>
+  </div>
+  <section class="card"><div class="card-head"><h2>الأعمال لكل فني</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>الفني</th><th class="num">الفرع</th><th class="num">الأعمال</th><th class="num">أعمال مفتوحة</th><th class="num">أعمال مكتملة</th></tr></thead>
+        <tbody><tr><td>محمود السيد</td><td>أوتو هب الإسكندرية</td><td class="num">٤</td><td class="num">٢</td><td class="num">٢</td></tr><tr><td>عمرو حسن</td><td>أوتو هب الإسكندرية</td><td class="num">٣</td><td class="num">٠</td><td class="num">٣</td></tr><tr><td>عمرو حسن</td><td>أوتو هب القاهرة</td><td class="num">٣</td><td class="num">١</td><td class="num">٢</td></tr><tr><td>محمود السيد</td><td>أوتو هب القاهرة</td><td class="num">٣</td><td class="num">١</td><td class="num">٢</td></tr><tr><td>عمرو حسن</td><td>أوتو هب الجيزة</td><td class="num">٢</td><td class="num">١</td><td class="num">١</td></tr><tr><td>محمود السيد</td><td>أوتو هب الجيزة</td><td class="num">٢</td><td class="num">١</td><td class="num">١</td></tr><tr><td>عمرو حسن</td><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td></tr><tr><td>عمرو حسن</td><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td></tr><tr><td>محمود السيد</td><td>أوتو هب القاهرة الجديدة</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td></tr><tr><td>محمود السيد</td><td>أوتو هب ٦ أكتوبر</td><td class="num">٠</td><td class="num">٠</td><td class="num">٠</td></tr></tbody>
+      </table>
+    </div></section>
+  <section class="card"><div class="card-head"><h2>إيراد الصيانة</h2></div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>السطر</th><th class="num">القيمة</th></tr></thead>
+        <tbody><tr><td><strong>الإيراد</strong></td><td class="num"><strong>ج.م ٤٢,٩٠٠</strong></td></tr><tr><td>العمالة</td><td class="num">ج.م ٣,٢٠٠</td></tr><tr><td>القطع</td><td class="num">ج.م ١,١٧٠</td></tr><tr><td>تسويات معتمدة</td><td class="num">(٣٠٠ ج.م)</td></tr><tr><td>أعمال مرحّلة</td><td class="num">ج.م ٣٨,٨٣٠</td></tr><tr><td>أعمال مكتملة</td><td class="num">١١</td></tr><tr><td>متوسط الفاتورة</td><td class="num">ج.م ٣,٩٠٠</td></tr></tbody>
+      </table>
+    </div></section>
+    <p class="page-refreshed muted small"><span class="status-where">كل الفروع · مدير النظام</span> &middot; <span>البيانات محدّثة لغاية</span> <strong>الأربعاء، ٣٠ ديسمبر ٢٠٢٦، ١٢:٣٠ م</strong></p>
+  </main>
+</div>
+<div class="install-prompt" data-install-prompt hidden>
+  <div class="install-prompt-copy">
+    <strong>ثبّت أوتو هب</strong>
+    <span class="muted">خلي المعرض على شاشتك الرئيسية، بضغطة واحدة.</span>
+  </div>
+  <div class="install-prompt-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-install-accept>تثبيت</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-install-dismiss>مش دلوقتي</button>
+  </div>
+</div>
+<script src="../../app.js" defer></script>
+<script src="../../demo.js"></script></body>
+</html>
